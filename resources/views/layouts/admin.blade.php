@@ -100,7 +100,7 @@
 
     
     <a href="{{ route('admin.certificates.index') }}" class="nav-link" data-label="Timetable">
-      <i class="bi bi-calendar3"></i>
+      <i class="bi bi-award"></i>
       <span class="nav-label">Cetificate</span>
     </a>
 
