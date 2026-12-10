@@ -139,10 +139,14 @@
       <i class="bi bi-life-preserver"></i>
       <span class="nav-label">Help &amp; Support</span>
     </a>
-    <a href="#" class="nav-link" data-label="Logout">
+    <a href="{{ route('logout') }}" class="nav-link" data-label="Logout" onclick="event.preventDefault();
+                                                     document.getElementById('logout-form').submit();">
       <i class="bi bi-box-arrow-right"></i>
       <span class="nav-label">Logout</span>
     </a>
+    <form id="logout-form" action="{{ route('logout') }}" method="POST" class="d-none">
+                                        @csrf
+                                    </form>
   </div>
 </aside>
 
@@ -194,7 +198,13 @@
           <li><a class="dropdown-item" href="#"><i class="bi bi-gear me-2"></i>Account Settings</a></li>
           <li><a class="dropdown-item" href="#"><i class="bi bi-shield-check me-2"></i>Privacy</a></li>
           <li><hr class="dropdown-divider"></li>
-          <li><a class="dropdown-item text-danger" href="#"><i class="bi bi-box-arrow-right me-2"></i>Sign out</a></li>
+          <li><a class="dropdown-item text-danger" href="{{ route('logout') }}"
+                                       onclick="event.preventDefault();
+                                                     document.getElementById('logout-form').submit();"><i class="bi bi-box-arrow-right me-2"></i>Sign out</a>
+                                                     <form id="logout-form" action="{{ route('logout') }}" method="POST" class="d-none">
+                                        @csrf
+                                    </form>
+                                  </li>
         </ul>
       </div>
 
