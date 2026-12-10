@@ -98,6 +98,12 @@
       <span class="nav-label">Timetable</span>
     </a>
 
+    
+    <a href="{{ route('admin.certificates.index') }}" class="nav-link" data-label="Timetable">
+      <i class="bi bi-calendar3"></i>
+      <span class="nav-label">Cetificate</span>
+    </a>
+
     <div class="nav-section-title">Administration</div>
 
     <a href="#" class="nav-link" data-label="Fees & Payments">

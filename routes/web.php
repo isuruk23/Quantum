@@ -15,6 +15,7 @@ use App\Http\Controllers\Admin\ExaminationController;
 use App\Http\Controllers\Admin\ExamResultController;
 use App\Http\Controllers\Admin\PaymentController;
 use App\Http\Controllers\CertificateController;
+use App\Http\Controllers\AdminController;
 use App\Http\Controllers\Admin\StaffLeaveController;
 
 Route::get('/', function () {
@@ -22,6 +23,7 @@ Route::get('/', function () {
 });
 
 Route::middleware(['auth'])->prefix('admin')->name('admin.')->group(function () {
+    Route::get('dashboard', [AdminController::class, 'index'])->name('dashboard');
     Route::resource('students', StudentController::class);
     Route::resource('staff', StaffController::class);
     Route::resource('courses', CourseController::class);

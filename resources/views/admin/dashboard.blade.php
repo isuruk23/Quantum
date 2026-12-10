@@ -1,5 +1,8 @@
 
-    <!-- Page head -->
+@extends('layouts.admin')
+
+  @section('content')
+<!-- Page head -->
     <div class="page-head">
       <div>
         <div class="breadcrumb-mini">
@@ -400,3 +403,4 @@
       </div>
 
     </div>
+    @endsection
