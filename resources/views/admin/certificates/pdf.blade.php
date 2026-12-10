@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+
+    <style>
+        @page {
+            size: A4 landscape;
+            margin: 0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 297mm;
+            height: 210mm;
+            margin: 0;
+            padding: 0;
+        }
+
+        .certificate-page {
+            position: relative;
+            width: 297mm;
+            height: 210mm;
+            overflow: hidden;
+        }
+
+        /* Original certificate background */
+        .certificate-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 297mm;
+            height: 210mm;
+            z-index: 1;
+        }
+
+        /* Student name */
+        .student-name {
+            position: absolute;
+            z-index: 2;
+
+            /* Adjust these values to match your original template */
+            top: 95mm;
+            left: 20mm;
+            width: 257mm;
+
+            text-align: center;
+            font-family: DejaVu Sans, sans-serif;
+            font-size: 20pt;
+            font-weight: bold;
+            color: #010618;
+        }
+
+        /* Course name - optional */
+        .course-name {
+            position: absolute;
+            z-index: 2;
+            top: 125mm;
+            left: 20mm;
+            width: 257mm;
+
+            text-align: center;
+            font-family: DejaVu Sans, sans-serif;
+            font-size: 19pt;
+            color: #172554;
+        }
+
+        /* Completion date - optional */
+        .completion-date {
+            position: absolute;
+            z-index: 2;
+            top: 151mm;
+            left: 20mm;
+            width: 257mm;
+
+            text-align: center;
+            font-family: DejaVu Sans, sans-serif;
+            font-size: 13pt;
+            color: #333333;
+        }
+
+        /* Certificate number - optional */
+        .certificate-number {
+            position: absolute;
+            z-index: 2;
+            bottom: 12mm;
+            left: 15mm;
+
+            font-family: DejaVu Sans, sans-serif;
+            font-size: 9pt;
+            color: #333333;
+        }
+    </style>
+</head>
+
+<body>
+
+@php
+    $backgroundPath = public_path('public/images/certificate-template.png');
+    $backgroundImage = 'file://' . str_replace('\\', '/', $backgroundPath);
+@endphp
+
+<div class="certificate-page">
+
+    {{-- Original A4 certificate background --}}
+    <img
+        src="{{ public_path('images/certificate_template.png') }}"
+        class="certificate-background"
+    >
+
+    {{-- Student Name --}}
+    <div class="student-name">
+        {{ $certificate->student_name }}
+    </div>
+
+    {{-- Course Name --}}
+    <div class="course-name">
+        {{ $certificate->course_name }}
+    </div>
+
+    {{-- Completion Date --}}
+    <div class="completion-date">
+        {{ $certificate->completion_date
+            ? \Carbon\Carbon::parse($certificate->completion_date)->format('d F Y')
+            : '' }}
+    </div>
+
+    {{-- Certificate Number --}}
+    <div class="certificate-number">
+        Certificate No: {{ $certificate->certificate_no }}
+    </div>
+
+</div>
+
+</body>
+</html>
