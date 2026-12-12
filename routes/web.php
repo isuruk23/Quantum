@@ -58,6 +58,9 @@ Route::middleware(['auth'])->prefix('admin')->name('admin.')->group(function () 
 
         Route::delete('/certificates/{id}', [CertificateController::class, 'destroy'])
             ->name('certificates.destroy');
+
+        Route::get('/certificates/verify/{certificate_no}', [CertificateController::class, 'verify'])
+            ->name('certificate.verify');
 });
 Auth::routes();
 

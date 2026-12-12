@@ -9,6 +9,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
 use Illuminate\Validation\ValidationException;
+use SimpleSoftwareIO\QrCode\Facades\QrCode;
 
 class CertificateController extends Controller
 {
@@ -275,11 +276,17 @@ class CertificateController extends Controller
    public function pdf($id)
 {
     $certificate = Certificate::findOrFail($id);
-// dd(file_exists(public_path('images/certificate_template.png')));
+// dd(file_exists(public_path('images/profile/SN0005.jpeg')));
+// dd($certificate->profile_photo);    
+$student = $certificate->enrollment->student;
+
+$qrcode = QRCode::format('png')
+        ->size(150)
+        ->generate(route('admin.certificate.verify', ['certificate_no' => $student->student_id]));
     $pdf = Pdf::setOptions([
         'isRemoteEnabled' => true,
         'chroot' => public_path(),
-    ])->loadView('admin.certificates.pdf', compact('certificate'));
+    ])->loadView('admin.certificates.pdf', compact('certificate','qrcode'));
 
     $pdf->setPaper('a4', 'landscape');
 
@@ -307,6 +314,28 @@ class CertificateController extends Controller
         return $pdf->download(
             $certificate->certificate_no . '.pdf'
         );
+    }
+
+    public function verify($certificate_no)
+    {
+        $certificate = Certificate::where('certificate_no', $certificate_no)
+            ->with([
+                'enrollment.student',
+                'enrollment.batch.course'
+            ])
+            ->first();
+
+        if (!$certificate) {
+            return view('admin.certificates.verify', [
+                'valid' => false,
+                'message' => 'Certificate not found or invalid.'
+            ]);
+        }
+
+        return view('admin.certificates.verify', [
+            'valid' => true,
+            'certificate' => $certificate
+        ]);
     }
 
 

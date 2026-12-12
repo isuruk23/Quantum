@@ -10,6 +10,8 @@ return new class extends Migration {
         Schema::create('students', function (Blueprint $table) {
             $table->increments('id');
             $table->string('student_id', 20)->unique();
+            $table->string('profile_photo', 20)->nullable()
+                ->comment('Stores the filename of the student\'s profile photo');
             $table->string('first_name', 50);
             $table->string('last_name', 50);
             $table->string('father_name', 100)->nullable();

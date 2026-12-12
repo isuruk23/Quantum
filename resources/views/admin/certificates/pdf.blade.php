@@ -85,6 +85,32 @@
             color: #333333;
         }
 
+         .from-date {
+            position: absolute;
+            z-index: 2;
+            top: 135mm;
+            left: 21mm;
+            width: 257mm;
+
+            text-align: center;
+            font-family: Roboto, sans-serif;
+            font-size: 12pt;
+            color: #333333;
+        }
+
+        .to-date {
+            position: absolute;
+            z-index: 2;
+            top: 135mm;
+            left: 60mm;
+            width: 257mm;
+
+            text-align: center;
+            font-family: Roboto, sans-serif;
+            font-size: 12pt;
+            color: #333333;
+        }
+
         /* Certificate number - optional */
         .certificate-number {
             position: absolute;
@@ -92,9 +118,30 @@
             bottom: 12mm;
             left: 15mm;
 
-            font-family: DejaVu Sans, sans-serif;
+            font-family: Roboto, sans-serif;
             font-size: 9pt;
             color: #333333;
+        }
+        .profile-photo {
+            position: fixed;
+            z-index: 2;
+            border: 1px solid #000;
+            top: 97mm;
+            left: 16mm;
+            width: 150px;
+            height: 150px;
+            object-fit: cover;  
+        }
+
+        .qr-image{
+            position: fixed;
+            z-index: 2;
+            border: 1px solid #000;
+            top: 97mm;
+            left: 16mm;
+            width: 150px;
+            height: 150px;
+            object-fit: cover;  
         }
     </style>
 </head>
@@ -119,6 +166,23 @@
         {{ $certificate->student_name }}
     </div>
 
+    <div class="profile-photo">
+        @if ($certificate->profile_photo)
+            <img src="{{ public_path('profile/' . $certificate->profile_photo) }}" alt="Profile Photo" class="profile-photo">
+        @else
+            <img src="{{ public_path('images/profile/SN0005.jpeg') }}" alt="Default Profile Photo" class="profile-photo">
+        @endif
+    </div>
+
+    <div class="qr-image">
+        @if ($qr_code)
+            <img src="{{ $qr_code }}" alt="QR Code" class="qr-image">
+        @else
+            <img src="{{ public_path('images/qr_codes/default_qr.png') }}" alt="Default QR Code" class="qr-image">
+        @endif
+
+    </div>
+
     {{-- Course Name --}}
     <div class="course-name">
         {{ $certificate->course_name }}
@@ -127,7 +191,21 @@
     {{-- Completion Date --}}
     <div class="completion-date">
         {{ $certificate->completion_date
-            ? \Carbon\Carbon::parse($certificate->completion_date)->format('d F Y')
+            ? \Carbon\Carbon::parse($certificate->completion_date)->format('d m Y')
+            : '' }}
+    </div>
+
+    {{-- From Date --}}
+    <div class="from-date">
+        {{ $certificate->from_date
+            ? \Carbon\Carbon::parse($certificate->from_date)->format('d m Y')
+            : '' }}
+    </div>
+
+    {{-- To Date --}}
+    <div class="to-date">
+        {{ $certificate->to_date
+            ? \Carbon\Carbon::parse($certificate->to_date)->format('d m Y')
             : '' }}
     </div>
 
