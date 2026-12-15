@@ -280,7 +280,7 @@ class CertificateController extends Controller
         'enrollment.batch.course'
     ])->findOrFail($id);
 
-    dd($certificate->enrollment->student);
+    $date_of_birth = $certificate->enrollment->student->date_of_birth;
 
     $student = $certificate->enrollment->student;
 
@@ -304,7 +304,8 @@ class CertificateController extends Controller
         'chroot' => public_path(),
     ])->loadView('admin.certificates.pdf', compact(
         'certificate',
-        'qr_code'
+        'qr_code',
+        'date_of_birth',
     ));
 
     $pdf->setPaper('a4', 'landscape');
