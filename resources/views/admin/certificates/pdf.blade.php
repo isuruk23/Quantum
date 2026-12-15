@@ -87,8 +87,8 @@
         .date-of-birth{
             position: absolute;
             z-index: 2;
-            top: 120mm;
-            left: 40mm;
+            top: 100mm;
+            left: 30mm;
             width: 257mm;
 
             text-align: center;
@@ -204,7 +204,7 @@
 
     {{-- Course Name --}}
     <div class="course-name">
-        {{ $certificate->course_name }} course
+        {{ $certificate->course_name }} 
     </div>
 
     {{-- Completion Date --}}
