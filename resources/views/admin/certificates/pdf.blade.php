@@ -198,7 +198,7 @@
     </div>
 
     <div class="passport-number">
-        {{ $passport_no }}
+        {{ $certificate->passport_no }}
     </div>
 
     <div class="profile-photo">
