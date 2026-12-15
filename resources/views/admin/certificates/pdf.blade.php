@@ -84,6 +84,18 @@
             font-size: 13pt;
             color: #333333;
         }
+        .date-of-birth{
+            position: absolute;
+            z-index: 2;
+            top: 120mm;
+            left: 40mm;
+            width: 257mm;
+
+            text-align: center;
+            font-family: Roboto, sans-serif;
+            font-size: 13pt;
+            color: #333333;
+        }
 
          .from-date {
             position: absolute;
@@ -166,6 +178,13 @@
         {{ $certificate->student_name }}
     </div>
 
+     {{-- From Date --}}
+    <div class="date-of-birth">
+        {{ $certificate->from_date
+            ? \Carbon\Carbon::parse($certificate->date_of_birth)->format('d m Y')
+            : '' }}
+    </div>
+
     <div class="profile-photo">
         @if ($certificate->profile_photo)
             <img src="{{ public_path('profile/' . $certificate->profile_photo) }}" alt="Profile Photo" class="profile-photo">
@@ -185,7 +204,7 @@
 
     {{-- Course Name --}}
     <div class="course-name">
-        {{ $certificate->course_name }}
+        {{ $certificate->course_name }} course
     </div>
 
     {{-- Completion Date --}}
