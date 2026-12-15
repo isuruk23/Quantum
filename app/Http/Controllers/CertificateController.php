@@ -280,6 +280,8 @@ class CertificateController extends Controller
         'enrollment.batch.course'
     ])->findOrFail($id);
 
+    dd($certificate);
+
     $date_of_birth = $certificate->enrollment->student->date_of_birth;
    
     $student = $certificate->enrollment->student;
