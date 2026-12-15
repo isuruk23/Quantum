@@ -11,6 +11,7 @@ return new class extends Migration {
             $table->increments('id');
             $table->string('course_code', 20)->unique();
             $table->string('course_name', 100);
+            $table->string('course_approval_no');
             $table->unsignedInteger('duration_value')->nullable();
             $table->enum('duration_unit', ['Days', 'Months', 'Years'])->default('Months');
             $table->decimal('total_fee', 10, 2)->nullable();

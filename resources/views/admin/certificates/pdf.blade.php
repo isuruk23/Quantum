@@ -127,8 +127,8 @@
         .certificate-number {
             position: absolute;
             z-index: 2;
-            bottom: 12mm;
-            left: 15mm;
+            bottom: 30mm;
+            right: 15mm;
 
             font-family: Roboto, sans-serif;
             font-size: 9pt;
@@ -230,7 +230,7 @@
 
     {{-- Certificate Number --}}
     <div class="certificate-number">
-        Certificate No: {{ $certificate->certificate_no }}
+        {{ $certificate->certificate_no }}
     </div>
 
 </div>
