@@ -281,7 +281,7 @@ class CertificateController extends Controller
     ])->findOrFail($id);
 
     $date_of_birth = $certificate->enrollment->student->date_of_birth;
-
+dd($date_of_birth);
     $student = $certificate->enrollment->student;
 
     // Generate QR code
