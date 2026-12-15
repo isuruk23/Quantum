@@ -280,13 +280,13 @@ class CertificateController extends Controller
 // dd($certificate->profile_photo);    
 $student = $certificate->enrollment->student;
 
-$qrcode = QRCode::format('png')
+$qr_code = QRCode::format('png')
         ->size(150)
         ->generate(route('admin.certificate.verify', ['certificate_no' => $student->student_id]));
     $pdf = Pdf::setOptions([
         'isRemoteEnabled' => true,
         'chroot' => public_path(),
-    ])->loadView('admin.certificates.pdf', compact('certificate','qrcode'));
+    ])->loadView('admin.certificates.pdf', compact('certificate','qr_code '));
 
     $pdf->setPaper('a4', 'landscape');
 
