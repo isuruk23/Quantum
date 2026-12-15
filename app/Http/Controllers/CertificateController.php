@@ -280,6 +280,8 @@ class CertificateController extends Controller
         'enrollment.batch.course'
     ])->findOrFail($id);
 
+    dd($certificate->student->date_of_birth);
+
     $student = $certificate->enrollment->student;
 
     // Generate QR code

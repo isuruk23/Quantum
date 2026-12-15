@@ -180,7 +180,7 @@
 
      {{-- From Date --}}
     <div class="date-of-birth">
-        {{ $certificate->from_date
+        {{ $certificate->date_of_birth
             ? \Carbon\Carbon::parse($certificate->date_of_birth)->format('d m Y')
             : '' }}
     </div>
