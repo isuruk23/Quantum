@@ -70,6 +70,18 @@
             font-size: 19pt;
             color: #172554;
         }
+        .passport-number{
+            position: absolute;
+            z-index: 2;
+            top: 110mm;
+            right: 20mm;
+            width: 257mm;
+
+            text-align: center;
+            font-family: Roboto, sans-serif;
+            font-size: 12pt;
+            color: #333333;
+        }
 
         /* Completion date - optional */
         .completion-date {
@@ -183,6 +195,10 @@
         {{ $date_of_birth
             ? \Carbon\Carbon::parse($date_of_birth)->format('d m Y')
             : '' }}
+    </div>
+
+    <div class="passport-number">
+        {{ $passport_number }}
     </div>
 
     <div class="profile-photo">
