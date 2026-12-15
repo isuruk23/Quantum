@@ -74,7 +74,7 @@
             position: absolute;
             z-index: 2;
             top: 110mm;
-            right: 20mm;
+            right: 0mm;
             width: 257mm;
 
             text-align: center;
@@ -198,7 +198,7 @@
     </div>
 
     <div class="passport-number">
-        {{ $certificate->enrollment->student->passport_no }} PP
+        {{ $certificate->enrollment->student->passport_no }}
     </div>
 
     <div class="profile-photo">
