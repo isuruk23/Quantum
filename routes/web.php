@@ -3,6 +3,7 @@
 use Illuminate\Support\Facades\Route;
 
 
+use App\Http\Controllers\PageController;
 
 use App\Http\Controllers\Admin\StudentController;
 use App\Http\Controllers\Admin\StaffController;
@@ -18,9 +19,6 @@ use App\Http\Controllers\CertificateController;
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\Admin\StaffLeaveController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
 
 Route::middleware(['auth'])->prefix('admin')->name('admin.')->group(function () {
     Route::get('dashboard', [AdminController::class, 'index'])->name('dashboard');
@@ -64,4 +62,17 @@ Route::middleware(['auth'])->prefix('admin')->name('admin.')->group(function () 
 });
 Auth::routes();
 
-Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
+Route::get('/', [PageController::class, 'index'])->name('home');
+Route::get('/about', [PageController::class, 'about'])->name('about');
+Route::get('/courses', [PageController::class, 'courses'])->name('courses');
+Route::get('/facilities', [PageController::class, 'facilities'])->name('facilities');
+Route::get('/verify', [PageController::class, 'verify'])->name('verify');
+Route::get('/contact', [PageController::class, 'contact'])->name('contact');
+
+
+
+
+Route::get('/verify-certificate/{certificate_no}', [
+    CertificateController::class,
+    'verifyJson'
+])->name('certificate.verify.json');

@@ -374,4 +374,46 @@ class CertificateController extends Controller
             ->route('admin.certificates.index')
             ->with('success', 'Certificate deleted successfully.');
     }
+
+
+    public function verifyJson($certificate_no)
+    {
+        $certificate = Certificate::where('certificate_no', $certificate_no)
+            ->first();
+
+        if (!$certificate) {
+            return response()->json([
+                'success' => false,
+                'valid' => false,
+                'message' => 'No certificate found with this Certificate ID.',
+                'id' => $certificate_no,
+                'data' => null
+            ], 404);
+        }
+
+        return response()->json([
+            'success' => true,
+            'valid' => true,
+            'message' => 'Certificate successfully verified.',
+            'id' => $certificate->certificate_no,
+
+            'data' => [
+                'certificate_no' => $certificate->certificate_no,
+                'name' => $certificate->student_name,
+                'program' => $certificate->course_name,
+
+                'issued' => $certificate->issue_date
+                    ? \Carbon\Carbon::parse($certificate->issue_date)->format('d F Y')
+                    : null,
+
+                'completion_date' => $certificate->completion_date
+                    ? \Carbon\Carbon::parse($certificate->completion_date)->format('d F Y')
+                    : null,
+
+                'grade' => $certificate->grade,
+                'final_marks' => $certificate->final_marks,
+                'issued_by' => $certificate->issued_by,
+            ]
+        ], 200);
+    }
 }
