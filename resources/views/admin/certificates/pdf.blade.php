@@ -138,7 +138,7 @@
             z-index: 2;
             border: 1px solid #000;
             top: 97mm;
-            left: 16mm;
+            left: 70mm;
             width: 150px;
             height: 150px;
             object-fit: cover;  
