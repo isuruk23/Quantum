@@ -51,8 +51,8 @@
             width: 257mm;
 
             text-align: center;
-            font-family: DejaVu Sans, sans-serif;
-            font-size: 20pt;
+            font-family: Roboto, sans-serif;
+            font-size: 16pt;
             font-weight: bold;
             color: #010618;
         }
@@ -66,7 +66,7 @@
             width: 257mm;
 
             text-align: center;
-            font-family: DejaVu Sans, sans-serif;
+            font-family: Roboto, sans-serif;
             font-size: 19pt;
             color: #172554;
         }
@@ -80,7 +80,7 @@
             width: 257mm;
 
             text-align: center;
-            font-family: DejaVu Sans, sans-serif;
+            font-family: Roboto, sans-serif;
             font-size: 13pt;
             color: #333333;
         }
