@@ -284,11 +284,11 @@ $qr_code = QRCode::format('png')
         ->size(150)
         ->generate(route('admin.certificate.verify', ['certificate_no' => $student->student_id]));
     
-    dd($qr_code);
+   
         $pdf = Pdf::setOptions([
         'isRemoteEnabled' => true,
         'chroot' => public_path(),
-    ])->loadView('admin.certificates.pdf', compact('certificate','qr_code '));
+    ])->loadView('admin.certificates.pdf', compact('certificate','qr_code'));
 
 
 
