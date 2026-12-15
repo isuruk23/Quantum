@@ -127,7 +127,7 @@
         .certificate-number {
             position: absolute;
             z-index: 2;
-            bottom: 25mm;
+            bottom: 26mm;
             right: 70mm;
 
             font-family: Roboto, sans-serif;
