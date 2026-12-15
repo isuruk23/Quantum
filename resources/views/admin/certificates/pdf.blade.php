@@ -186,7 +186,7 @@
     </div>
 
     <div class="profile-photo">
-        @if ($certificate->profile_photo)
+        @if ($certificate->profile_photo && file_exists(public_path('profile/' . $certificate->profile_photo)))
             <img src="{{ public_path('profile/' . $certificate->profile_photo) }}" alt="Profile Photo" class="profile-photo">
         @else
             <img src="{{ public_path('images/profile/SN0005.jpeg') }}" alt="Default Profile Photo" class="profile-photo">
