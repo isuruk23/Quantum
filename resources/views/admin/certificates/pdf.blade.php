@@ -87,8 +87,8 @@
         .date-of-birth{
             position: absolute;
             z-index: 2;
-            top: 100mm;
-            left: 30mm;
+            top: 110mm;
+            left: 20mm;
             width: 257mm;
 
             text-align: center;
