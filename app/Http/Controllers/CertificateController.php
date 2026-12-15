@@ -275,22 +275,35 @@ class CertificateController extends Controller
      */
    public function pdf($id)
 {
-    $certificate = Certificate::findOrFail($id);
-// dd(file_exists(public_path('images/profile/SN0005.jpeg')));
-// dd($certificate->profile_photo);    
-$student = $certificate->enrollment->student;
+    $certificate = Certificate::with([
+        'enrollment.student',
+        'enrollment.batch.course'
+    ])->findOrFail($id);
 
-$qr_code = QRCode::format('png')
-        ->size(150)
-        ->generate(route('admin.certificate.verify', ['certificate_no' => $student->student_id]));
-    
-   
-        $pdf = Pdf::setOptions([
+    $student = $certificate->enrollment->student;
+
+    // Generate QR code
+    $qrCode = QrCode::format('png')
+        ->size(300)
+        ->margin(1)
+        ->errorCorrection('H')
+        ->generate(
+            route('admin.certificate.verify', [
+                'certificate_no' => $certificate->certificate_no
+            ])
+        );
+
+    // Convert QR code to Base64
+    $qr_code = 'data:image/png;base64,' . base64_encode($qrCode);
+
+    $pdf = Pdf::setOptions([
         'isRemoteEnabled' => true,
+        'isHtml5ParserEnabled' => true,
         'chroot' => public_path(),
-    ])->loadView('admin.certificates.pdf', compact('certificate','qr_code'));
-
-
+    ])->loadView('admin.certificates.pdf', compact(
+        'certificate',
+        'qr_code'
+    ));
 
     $pdf->setPaper('a4', 'landscape');
 
