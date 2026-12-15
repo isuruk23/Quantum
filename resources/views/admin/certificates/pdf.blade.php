@@ -88,12 +88,12 @@
             position: absolute;
             z-index: 2;
             top: 110mm;
-            left: 0mm;
+            left: -20mm;
             width: 257mm;
 
             text-align: center;
             font-family: Roboto, sans-serif;
-            font-size: 13pt;
+            font-size: 12pt;
             color: #333333;
         }
 
