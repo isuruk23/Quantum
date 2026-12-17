@@ -193,7 +193,7 @@
      {{-- From Date --}}
     <div class="date-of-birth">
         {{ $date_of_birth
-            ? \Carbon\Carbon::parse($date_of_birth)->format('d m Y')
+            ? \Carbon\Carbon::parse($date_of_birth)->format('d/m/Y')
             : '' }}
     </div>
 
@@ -226,21 +226,21 @@
     {{-- Completion Date --}}
     <div class="completion-date">
         {{ $certificate->completion_date
-            ? \Carbon\Carbon::parse($certificate->completion_date)->format('d m Y')
+            ? \Carbon\Carbon::parse($certificate->completion_date)->format('d/m/Y')
             : '' }}
     </div>
 
     {{-- From Date --}}
     <div class="from-date">
         {{ $certificate->from_date
-            ? \Carbon\Carbon::parse($certificate->from_date)->format('d m Y')
+            ? \Carbon\Carbon::parse($certificate->from_date)->format('d/m/Y')
             : '' }}
     </div>
 
     {{-- To Date --}}
     <div class="to-date">
         {{ $certificate->to_date
-            ? \Carbon\Carbon::parse($certificate->to_date)->format('d m Y')
+            ? \Carbon\Carbon::parse($certificate->to_date)->format('d/m/Y')
             : '' }}
     </div>
 
