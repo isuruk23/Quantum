@@ -140,10 +140,10 @@
             position: absolute;
             z-index: 2;
             bottom: 26mm;
-            right: 72mm;
+            right: 71mm;
 
             font-family: "Times New Roman", Times, serif;
-            font-size: 12pt;
+            font-size: 11pt;
             color: #333333;
         }
         .profile-photo {
