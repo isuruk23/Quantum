@@ -143,7 +143,7 @@
             right: 73mm;
 
             font-family: "Times New Roman", Times, serif;
-            font-size: 10pt;
+            font-size: 9pt;
             color: #333333;
         }
         .profile-photo {
