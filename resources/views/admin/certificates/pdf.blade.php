@@ -74,7 +74,7 @@
             position: absolute;
             z-index: 2;
             top: 110mm;
-            left: 95mm;
+            left: 100mm;
             width: 257mm;
 
             text-align: center;
@@ -139,11 +139,11 @@
         .certificate-number {
             position: absolute;
             z-index: 2;
-            bottom: 25mm;
+            bottom: 26mm;
             right: 72mm;
 
             font-family: "Times New Roman", Times, serif;
-            font-size: 11pt;
+            font-size: 10pt;
             color: #333333;
         }
         .profile-photo {
