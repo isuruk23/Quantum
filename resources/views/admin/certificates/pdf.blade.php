@@ -139,11 +139,11 @@
         .certificate-number {
             position: absolute;
             z-index: 2;
-            bottom: 26mm;
+            bottom: 25mm;
             right: 73mm;
 
             font-family: "Times New Roman", Times, serif;
-            font-size: 9pt;
+            font-size: 10pt;
             color: #333333;
         }
         .profile-photo {
