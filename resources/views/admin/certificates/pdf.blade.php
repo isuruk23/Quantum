@@ -74,7 +74,7 @@
             position: absolute;
             z-index: 2;
             top: 110mm;
-            left: 100mm;
+            left: 90mm;
             width: 257mm;
 
             text-align: center;
@@ -100,11 +100,11 @@
             position: absolute;
             z-index: 2;
             top: 110mm;
-            left: -20mm;
+            left: -30mm;
             width: 257mm;
 
             text-align: center;
-            font-family: Roboto, sans-serif;
+            font-family: "Times New Roman", Times, serif;
             font-size: 12pt;
             color: #333333;
         }
