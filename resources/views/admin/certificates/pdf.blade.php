@@ -51,7 +51,7 @@
             width: 257mm;
 
             text-align: center;
-            font-family: Roboto, sans-serif;
+            font-family: "Times New Roman", Times, serif;
             font-size: 16pt;
             font-weight: bold;
             color: #010618;
@@ -66,7 +66,7 @@
             width: 257mm;
 
             text-align: center;
-            font-family: Roboto, sans-serif;
+            font-family: "Times New Roman", Times, serif;
             font-size: 19pt;
             color: #172554;
         }
@@ -78,7 +78,7 @@
             width: 257mm;
 
             text-align: center;
-            font-family: Roboto, sans-serif;
+            font-family: "Times New Roman", Times, serif;
             font-size: 12pt;
             color: #333333;
         }
@@ -92,7 +92,7 @@
             width: 257mm;
 
             text-align: center;
-            font-family: Roboto, sans-serif;
+            font-family: "Times New Roman", Times, serif;
             font-size: 13pt;
             color: #333333;
         }
@@ -117,8 +117,8 @@
             width: 257mm;
 
             text-align: center;
-            font-family: Roboto, sans-serif;
-            font-size: 12pt;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 13pt;
             color: #333333;
         }
 
@@ -130,8 +130,8 @@
             width: 257mm;
 
             text-align: center;
-            font-family: Roboto, sans-serif;
-            font-size: 12pt;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 13pt;
             color: #333333;
         }
 
@@ -142,7 +142,7 @@
             bottom: 26mm;
             right: 70mm;
 
-            font-family: Roboto, sans-serif;
+            font-family: "Times New Roman", Times, serif;
             font-size: 9pt;
             color: #333333;
         }
