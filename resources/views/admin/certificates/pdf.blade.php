@@ -139,7 +139,7 @@
         .certificate-number {
             position: absolute;
             z-index: 2;
-            bottom: 26mm;
+            bottom: 25mm;
             right: 73mm;
 
             font-family: "Times New Roman", Times, serif;
