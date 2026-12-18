@@ -146,6 +146,18 @@
             font-size: 10pt;
             color: #333333;
         }
+
+
+        .date-issued {
+            position: absolute;
+            z-index: 2;
+            bottom: 26mm;
+            right: 53mm;
+
+            font-family: "Times New Roman", Times, serif;
+            font-size: 10pt;
+            color: #333333;
+        }
         .profile-photo {
             position: fixed;
             z-index: 2;
@@ -249,6 +261,16 @@
         {{ $certificate->certificate_no }}
     </div>
 
+    <div class="certificate-number">
+        {{ $certificate->certificate_no }}
+    </div>
+
+    {{-- Date Issued --}}
+    <div class="date-issued">
+        {{ $certificate->issue_date
+            ? \Carbon\Carbon::parse($certificate->issue_date)->format('d/m/Y')
+            : '' }}
+    </div>
 </div>
 
 </body>
