@@ -112,7 +112,7 @@
          .from-date {
             position: absolute;
             z-index: 2;
-            top: 137mm;
+            top: 135mm;
             left: 21mm;
             width: 257mm;
 
@@ -125,7 +125,7 @@
         .to-date {
             position: absolute;
             z-index: 2;
-            top: 137mm;
+            top: 135mm;
             left: 60mm;
             width: 257mm;
 
