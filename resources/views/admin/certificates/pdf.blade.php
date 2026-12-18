@@ -139,7 +139,7 @@
         .certificate-number {
             position: absolute;
             z-index: 2;
-            bottom: 25mm;
+            bottom: 24mm;
             right: 73mm;
 
             font-family: "Times New Roman", Times, serif;
@@ -152,7 +152,7 @@
             position: absolute;
             z-index: 2;
             bottom: 26mm;
-            left: 53mm;
+            right: 10mm;
 
             font-family: "Times New Roman", Times, serif;
             font-size: 10pt;
