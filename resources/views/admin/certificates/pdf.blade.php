@@ -140,7 +140,7 @@
             position: absolute;
             z-index: 2;
             bottom: 26mm;
-            right: 63mm;
+            right: 65mm;
 
             font-family: "Times New Roman", Times, serif;
             font-size: 10pt;
