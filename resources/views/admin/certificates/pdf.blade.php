@@ -126,7 +126,7 @@
             position: absolute;
             z-index: 2;
             top: 135mm;
-            left: 60mm;
+            left: 50mm;
             width: 257mm;
 
             text-align: center;
