@@ -99,7 +99,7 @@
         .date-of-birth{
             position: absolute;
             z-index: 2;
-            top: 110mm;
+            top: 108mm;
             left: -25mm;
             width: 257mm;
 
