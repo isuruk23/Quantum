@@ -112,8 +112,8 @@
          .from-date {
             position: absolute;
             z-index: 2;
-            top: 135mm;
-            left: 18mm;
+            top: 134mm;
+            left: 19mm;
             width: 257mm;
 
             text-align: center;
@@ -125,8 +125,8 @@
         .to-date {
             position: absolute;
             z-index: 2;
-            top: 135mm;
-            left: 51mm;
+            top: 134mm;
+            left: 52mm;
             width: 257mm;
 
             text-align: center;
