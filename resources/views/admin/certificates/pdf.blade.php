@@ -151,8 +151,8 @@
         .date-issued {
             position: absolute;
             z-index: 2;
-            bottom: 26mm;
-            left: 70mm;
+            bottom: 27mm;
+            left: 90mm;
 
             font-family: "Times New Roman", Times, serif;
             font-size: 10pt;
