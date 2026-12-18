@@ -125,8 +125,8 @@
         .to-date {
             position: absolute;
             z-index: 2;
-            top: 135mm;
-            left: 52mm;
+            top: 136mm;
+            left: 50mm;
             width: 257mm;
 
             text-align: center;
