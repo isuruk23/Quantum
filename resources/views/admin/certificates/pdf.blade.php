@@ -99,8 +99,8 @@
         .date-of-birth{
             position: absolute;
             z-index: 2;
-            top: 112mm;
-            left: -28mm;
+            top: 109mm;
+            left: -23mm;
             width: 257mm;
 
             text-align: center;
@@ -151,8 +151,8 @@
         .date-issued {
             position: absolute;
             z-index: 2;
-            bottom: 27mm;
-            left: 81mm;
+            bottom: 26mm;
+            left: 83mm;
 
             font-family: "Times New Roman", Times, serif;
             font-size: 10pt;
