@@ -162,7 +162,7 @@
             position: fixed;
             z-index: 2;
             border: 1px solid #000;
-            top: 110mm;
+            top: 100mm;
             left: 12mm;
             width: 150px;
             height: 150px;
@@ -173,7 +173,7 @@
             position: fixed;
             z-index: 2;
             border: 1px solid #000;
-            top: 110mm;
+            top: 100mm;
             right: 12mm;
             width: 150px;
             height: 150px;
