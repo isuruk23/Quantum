@@ -143,7 +143,7 @@
             right: 65mm;
 
             font-family: "Times New Roman", Times, serif;
-            font-size: 10pt;
+            font-size: 11pt;
             color: #333333;
         }
 
