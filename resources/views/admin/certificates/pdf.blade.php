@@ -46,7 +46,7 @@
             z-index: 2;
 
             /* Adjust these values to match your original template */
-            top: 98mm;
+            top: 105mm;
             left: 20mm;
             width: 257mm;
 
@@ -73,8 +73,8 @@
         .passport-number{
             position: absolute;
             z-index: 2;
-            top: 117mm;
-            left: 93mm;
+            top: 118mm;
+            left: 90mm;
             width: 257mm;
 
             text-align: center;
@@ -99,8 +99,8 @@
         .date-of-birth{
             position: absolute;
             z-index: 2;
-            top: 117mm;
-            left: -23mm;
+            top: 118mm;
+            left: -22mm;
             width: 257mm;
 
             text-align: center;
