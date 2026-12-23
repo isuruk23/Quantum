@@ -73,7 +73,7 @@
         .passport-number{
             position: absolute;
             z-index: 2;
-            top: 112mm;
+            top: 115mm;
             left: 93mm;
             width: 257mm;
 
@@ -99,7 +99,7 @@
         .date-of-birth{
             position: absolute;
             z-index: 2;
-            top: 112mm;
+            top: 115mm;
             left: -23mm;
             width: 257mm;
 
@@ -112,7 +112,7 @@
          .from-date {
             position: absolute;
             z-index: 2;
-            top: 140mm;
+            top: 142mm;
             left: 20mm;
             width: 257mm;
 
@@ -125,7 +125,7 @@
         .to-date {
             position: absolute;
             z-index: 2;
-            top: 140mm;
+            top: 142mm;
             left: 53mm;
             width: 257mm;
 
