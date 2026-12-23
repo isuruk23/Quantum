@@ -238,21 +238,21 @@
     {{-- Completion Date --}}
     <div class="completion-date">
         {{ $certificate->completion_date
-            ? \Carbon\Carbon::parse($certificate->completion_date)->format('d - M - Y')
+            ? \Carbon\Carbon::parse($certificate->completion_date)->format('d-M-Y')
             : '' }}
     </div>
 
     {{-- From Date --}}
     <div class="from-date">
         {{ $certificate->from_date
-            ? \Carbon\Carbon::parse($certificate->from_date)->format('d - M - Y')
+            ? \Carbon\Carbon::parse($certificate->from_date)->format('d-M-Y')
             : '' }}
     </div>
 
     {{-- To Date --}}
     <div class="to-date">
         {{ $certificate->to_date
-            ? \Carbon\Carbon::parse($certificate->to_date)->format('d - M - Y')
+            ? \Carbon\Carbon::parse($certificate->to_date)->format('d-M-Y')
             : '' }}
     </div>
 
