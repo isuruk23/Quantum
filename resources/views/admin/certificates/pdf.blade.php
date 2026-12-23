@@ -163,7 +163,7 @@
             position: fixed;
             z-index: 2;
             border: 1px solid #000;
-            top: 90mm;
+            top: 85mm;
             left: 22mm;
             width: 120px;
             height: 170px;
