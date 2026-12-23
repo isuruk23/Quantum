@@ -166,7 +166,7 @@
             top: 90mm;
             left: 20mm;
             width: 140px;
-            height: 200px;
+            height: 180px;
             object-fit: cover;  
         }
 
