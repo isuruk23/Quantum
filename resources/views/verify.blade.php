@@ -632,99 +632,99 @@ function renderResults(result) {
         '<span class="badge-verified">VALID</span>';
 
     resultsList.innerHTML = `
-        <div class="result-card valid">
+    <div class="result-card valid">
 
-            <div class="result-icon">
-                <i class="fas fa-check"></i>
-            </div>
+        <div class="result-icon">
+            <i class="fas fa-check"></i>
+        </div>
 
-            <div class="flex-grow-1">
+        <div class="flex-grow-1">
 
-                <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+            <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
 
-                    <div>
-                        <div class="result-title">Certificate Verified</div>
+                <div>
+                    <div class="result-title">Certificate Verified</div>
 
-                        <div class="result-sub">
-                            This certificate record was found in the
-                            official Quantum Campus registry.
-                        </div>
+                    <div class="result-sub">
+                        This certificate record was found in the
+                        official Quantum International Campus registry.
                     </div>
-
-                    <span class="badge-verified">VALID</span>
-
                 </div>
 
-                <div class="result-grid">
-
-                    <div>
-                        <span class="rl">Certificate ID</span>
-                        <span class="rv">
-                            <code>${escapeHtml(data.certificate_no)}</code>
-                        </span>
-                    </div>
-
-                    <div>
-                        <span class="rl">Student Name</span>
-                        <span class="rv">
-                            ${escapeHtml(data.name)}
-                        </span>
-                    </div>
-
-                    <div>
-                        <span class="rl">Programme</span>
-                        <span class="rv">
-                            ${escapeHtml(data.program)}
-                        </span>
-                    </div>
-
-                    <div>
-                        <span class="rl">Date Issued</span>
-                        <span class="rv">
-                            ${escapeHtml(data.issued || '-')}
-                        </span>
-                    </div>
-
-                    <div>
-                        <span class="rl">Completion Date</span>
-                        <span class="rv">
-                            ${escapeHtml(data.completion_date || '-')}
-                        </span>
-                    </div>
-
-                    <div>
-                        <span class="rl">Grade</span>
-                        <span class="rv">
-                            ${escapeHtml(data.grade || '-')}
-                        </span>
-                    </div>
-
-                    <div>
-                        <span class="rl">Final Marks</span>
-                        <span class="rv">
-                            ${escapeHtml(data.final_marks ?? '-')}
-                        </span>
-                    </div>
-
-                    <div>
-                        <span class="rl">Issued By</span>
-                        <span class="rv">
-                            ${escapeHtml(data.issued_by || '-')}
-                        </span>
-                    </div>
-
-                </div>
-
-                <p class="result-note">
-                    <i class="fas fa-info-circle me-1"></i>
-                    This is a computer-generated verification
-                    and does not require a signature.
-                </p>
+                <span class="badge-verified">VALID</span>
 
             </div>
+
+            <div class="result-grid">
+
+                <div>
+                    <span class="rl">Certificate ID</span>
+                    <span class="rv">
+                        <code>${escapeHtml(data.certificate_no)}</code>
+                    </span>
+                </div>
+
+                <div>
+                    <span class="rl">Student Name</span>
+                    <span class="rv">
+                        ${escapeHtml(data.name || '-')}
+                    </span>
+                </div>
+
+                <div>
+                    <span class="rl">Programme Name</span>
+                    <span class="rv">
+                        ${escapeHtml(data.program || '-')}
+                    </span>
+                </div>
+
+                <div>
+                    <span class="rl">Passport Number</span>
+                    <span class="rv">
+                        ${escapeHtml(data.passport_number || '-')}
+                    </span>
+                </div>
+
+                <div>
+                    <span class="rl">Started Date</span>
+                    <span class="rv">
+                        ${escapeHtml(data.started_date || '-')}
+                    </span>
+                </div>
+
+                <div>
+                    <span class="rl">Completed Date</span>
+                    <span class="rv">
+                        ${escapeHtml(data.completion_date || '-')}
+                    </span>
+                </div>
+
+                <div>
+                    <span class="rl">Date Issued</span>
+                    <span class="rv">
+                        ${escapeHtml(data.issued || '-')}
+                    </span>
+                </div>
+
+                <div>
+                    <span class="rl">Issued By</span>
+                    <span class="rv">
+                        ${escapeHtml(data.issued_by || 'Quantum International Campus')}
+                    </span>
+                </div>
+
+            </div>
+
+            <p class="result-note">
+                <i class="fas fa-info-circle me-1"></i>
+                This is a computer-generated verification
+                and does not require a signature.
+            </p>
 
         </div>
-    `;
+
+    </div>
+`;
 
     if (window.innerWidth < 992) {
         resultsWrap.scrollIntoView({

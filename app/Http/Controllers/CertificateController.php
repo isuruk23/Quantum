@@ -378,8 +378,12 @@ class CertificateController extends Controller
 
     public function verifyJson($certificate_no)
     {
-        $certificate = Certificate::where('certificate_no', $certificate_no)
-            ->first();
+        $certificate = Certificate::with([
+            'enrollment.student',
+            'enrollment.batch.course'
+        ])
+        ->where('certificate_no', $certificate_no)
+        ->first();
 
         if (!$certificate) {
             return response()->json([
@@ -391,6 +395,15 @@ class CertificateController extends Controller
             ], 404);
         }
 
+        $enrollment = $certificate->enrollment;
+        $student = $enrollment ? $enrollment->student : null;
+        $batch = $enrollment ? $enrollment->batch : null;
+
+        // Change passport_number to your actual students table column if different.
+        $passportNumber = $student->passport_number
+            ?? $student->passport_no
+            ?? '-';
+
         return response()->json([
             'success' => true,
             'valid' => true,
@@ -399,20 +412,28 @@ class CertificateController extends Controller
 
             'data' => [
                 'certificate_no' => $certificate->certificate_no,
+
                 'name' => $certificate->student_name,
+
                 'program' => $certificate->course_name,
 
-                'issued' => $certificate->issue_date
-                    ? \Carbon\Carbon::parse($certificate->issue_date)->format('d F Y')
-                    : null,
+                'passport_number' => $passportNumber,
+
+                'started_date' => $batch && $batch->start_date
+                    ? \Carbon\Carbon::parse($batch->start_date)->format('d - M - Y')
+                    : ($enrollment && $enrollment->enrollment_date
+                        ? \Carbon\Carbon::parse($enrollment->enrollment_date)->format('d - M - Y')
+                        : '-'),
 
                 'completion_date' => $certificate->completion_date
-                    ? \Carbon\Carbon::parse($certificate->completion_date)->format('d F Y')
-                    : null,
+                    ? \Carbon\Carbon::parse($certificate->completion_date)->format('d - M - Y')
+                    : '-',
 
-                'grade' => $certificate->grade,
-                'final_marks' => $certificate->final_marks,
-                'issued_by' => $certificate->issued_by,
+                'issued' => $certificate->issue_date
+                    ? \Carbon\Carbon::parse($certificate->issue_date)->format('d - M - Y')
+                    : '-',
+
+                'issued_by' => 'Quantum International Campus',
             ]
         ], 200);
     }
