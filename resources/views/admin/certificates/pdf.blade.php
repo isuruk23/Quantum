@@ -164,7 +164,7 @@
             z-index: 2;
             border: 1px solid #000;
             top: 90mm;
-            left: 12mm;
+            left: 18mm;
             width: 100px;
             height: 100px;
             object-fit: cover;  
@@ -174,10 +174,10 @@
             position: fixed;
             z-index: 2;
             border: 1px solid #000;
-            top: 100mm;
+            top: 90mm;
             right: 12mm;
-            width: 150px;
-            height: 150px;
+            width: 100px;
+            height: 100px;
             object-fit: cover;  
         }
     </style>
