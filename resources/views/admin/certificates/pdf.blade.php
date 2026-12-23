@@ -112,7 +112,7 @@
          .from-date {
             position: absolute;
             z-index: 2;
-            top: 134.5mm;
+            top: 40mm;
             left: 20mm;
             width: 257mm;
 
@@ -125,7 +125,7 @@
         .to-date {
             position: absolute;
             z-index: 2;
-            top: 134.5mm;
+            top: 40mm;
             left: 53mm;
             width: 257mm;
 
@@ -140,7 +140,7 @@
             position: absolute;
             z-index: 2;
             bottom: 26mm;
-            right: 62mm;
+            right: 70mm;
 
             font-family: "Times New Roman", Times, serif;
             font-size: 11pt;
