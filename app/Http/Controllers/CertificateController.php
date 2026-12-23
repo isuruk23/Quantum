@@ -347,6 +347,8 @@ class CertificateController extends Controller
             ])
             ->first();
 
+            dd($certificate);
+
         if (!$certificate) {
             return view('certificates_verify', [
                 'valid' => false,
