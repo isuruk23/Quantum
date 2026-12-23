@@ -292,7 +292,7 @@ class CertificateController extends Controller
         ->margin(1)
         ->errorCorrection('H')
         ->generate(
-            route('admin.certificate.verify', [
+            route('certificate.verify', [
                 'certificate_no' => $certificate->certificate_no
             ])
         );
