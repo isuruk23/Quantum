@@ -70,6 +70,7 @@
             font-size: 19pt;
             color: #172554;
         }
+
         .passport-number{
             position: absolute;
             z-index: 2;
@@ -100,7 +101,7 @@
             position: absolute;
             z-index: 2;
             top: 118mm;
-            left: -22mm;
+            left: -21mm;
             width: 257mm;
 
             text-align: center;
@@ -162,10 +163,10 @@
             position: fixed;
             z-index: 2;
             border: 1px solid #000;
-            top: 100mm;
+            top: 90mm;
             left: 12mm;
-            width: 150px;
-            height: 150px;
+            width: 100px;
+            height: 100px;
             object-fit: cover;  
         }
 
