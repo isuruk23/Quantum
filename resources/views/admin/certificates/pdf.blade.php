@@ -174,8 +174,8 @@
             position: fixed;
             z-index: 2;
             border: 1px solid #000;
-            top: 90mm;
-            right: 12mm;
+            top: 100mm;
+            right: 20mm;
             width: 100px;
             height: 100px;
             object-fit: cover;  
