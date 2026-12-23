@@ -61,7 +61,7 @@
         .course-name {
             position: absolute;
             z-index: 2;
-            top: 125mm;
+            top: 130mm;
             left: 20mm;
             width: 257mm;
 
