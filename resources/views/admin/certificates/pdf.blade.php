@@ -165,8 +165,8 @@
             border: 1px solid #000;
             top: 90mm;
             left: 20mm;
-            width: 140px;
-            height: 180px;
+            width: 130px;
+            height: 170px;
             object-fit: cover;  
         }
 
