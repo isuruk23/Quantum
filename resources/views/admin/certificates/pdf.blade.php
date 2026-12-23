@@ -164,9 +164,9 @@
             z-index: 2;
             border: 1px solid #000;
             top: 85mm;
-            left: 22mm;
+            left: 23mm;
             width: 115px;
-            height: 160px;
+            height: 158px;
             object-fit: cover;  
         }
 
