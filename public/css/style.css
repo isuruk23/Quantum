@@ -2485,3 +2485,173 @@
       backdrop-filter: blur(6px);
     }
     .hero-chip i { color: var(--accent-gold); font-size: 0.8rem; }
+
+
+   
+
+        .verification-wrapper {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 35px 15px;
+        }
+
+        .verification-card {
+            width: 100%;
+            max-width: 850px;
+            background: #fff;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 8px 35px rgba(0,0,0,.08);
+        }
+
+        .verification-header {
+            background: #0b2a6b;
+            color: #fff;
+            padding: 30px 25px;
+            text-align: center;
+        }
+
+        .verification-header h2 {
+            font-size: 27px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .verification-header p {
+            margin: 0;
+            font-size: 16px;
+            opacity: .85;
+        }
+
+        .verification-body {
+            padding: 35px;
+        }
+
+        .status-section {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .status-icon {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .status-valid {
+            background: #e6f7ed;
+            color: #16834a;
+        }
+
+        .status-invalid {
+            background: #fdeaea;
+            color: #d93025;
+        }
+
+        .status-title {
+            font-size: 25px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .status-description {
+            color: #687386;
+            font-size: 16px;
+        }
+
+        .valid-badge {
+            display: inline-block;
+            background: #e6f7ed;
+            color: #16834a;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 6px 15px;
+            border-radius: 30px;
+            margin-top: 8px;
+        }
+
+        .details-heading {
+            font-size: 20px;
+            font-weight: bold;
+            color: #0b2a6b;
+            border-bottom: 1px solid #e8ebf0;
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+        }
+
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .detail-item {
+            padding: 14px 16px;
+            background: #f8f9fc;
+            border: 1px solid #edf0f5;
+            border-radius: 8px;
+        }
+
+        .detail-label {
+            display: block;
+            color: #778195;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: .5px;
+            margin-bottom: 6px;
+        }
+
+        .detail-value {
+            display: block;
+            font-size: 17px;
+            font-weight: bold;
+            color: #263445;
+            overflow-wrap: anywhere;
+        }
+
+        .certificate-id {
+            color: #0b2a6b;
+        }
+
+        .verification-note {
+            background: #f1f5fb;
+            border-left: 4px solid #0b2a6b;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 25px;
+            color: #596579;
+            font-size: 15px;
+        }
+
+        .verification-footer {
+            border-top: 1px solid #edf0f5;
+            padding: 18px;
+            text-align: center;
+            color: #7b8493;
+            font-size: 14px;
+        }
+
+        @media(max-width: 576px) {
+            .verification-body {
+                padding: 22px 18px;
+            }
+
+            .details-grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .verification-header h2 {
+                font-size: 22px;
+            }
+        }

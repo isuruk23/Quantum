@@ -348,13 +348,13 @@ class CertificateController extends Controller
             ->first();
 
         if (!$certificate) {
-            return view('admin.certificates.verify', [
+            return view('certificates_verify', [
                 'valid' => false,
                 'message' => 'Certificate not found or invalid.'
             ]);
         }
 
-        return view('admin.certificates.verify', [
+        return view('certificates_verify', [
             'valid' => true,
             'certificate' => $certificate
         ]);
