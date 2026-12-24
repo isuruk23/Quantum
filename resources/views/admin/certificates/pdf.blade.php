@@ -90,9 +90,8 @@
             z-index: 2;
             top: 130mm;
             left: 20mm;
-            width: 257mm;
+            width: 100mm;
             letter-spacing: 1px;
-            font-weight: 600;
             text-align: center;
             font-family: "Times New Roman", Times, serif;
             font-size: 13pt;
@@ -103,7 +102,7 @@
             position: absolute;
             z-index: 2;
             top: 117mm;
-            left: 70mm;
+            left: 69mm;
             width: 257mm;
 
             text-align: center;
@@ -267,7 +266,7 @@
     This cerfiticate is issued to
     </div>
     <div class="course-para-2">
-    This  Training Course Complies with the provisions of Paragraph.4 of the standards A 3.2 of MLC 2006
+    This  Training Course Complies with the provisions of Paragraph.</br> 4 of the standards A 3.2 of MLC 2006
     </div>
 
     {{-- Completion Date --}}
