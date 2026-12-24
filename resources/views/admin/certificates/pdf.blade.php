@@ -61,13 +61,13 @@
         .course-name {
             position: absolute;
             z-index: 2;
-            top: 40mm;
+            top: 60mm;
             left: 20mm;
             width: 257mm;
-
+            text-weight: bold;
             text-align: center;
             font-family: "Times New Roman", Times, serif;
-            font-size: 23pt;
+            font-size: 20pt;
             color: #000;
         }
 
