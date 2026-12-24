@@ -278,7 +278,7 @@
 
     {{-- From Date --}}
     <div class="from-date">
-        Training Programme held from :
+        Training Programme held from :           
         {{ $certificate->from_date
             ? \Carbon\Carbon::parse($certificate->from_date)->format('d-M-Y')
             : '' }}
@@ -288,7 +288,7 @@
     <div class="to-date">
        to {{ $certificate->to_date
             ? \Carbon\Carbon::parse($certificate->to_date)->format('d-M-Y')
-            : '' }}                        <strong>(726 HRS)</strong>
+            : '' }}                        <strong style="left-margin: 100px;">(726 HRS)</strong>
     </div>
 
     {{-- Certificate Number --}}
