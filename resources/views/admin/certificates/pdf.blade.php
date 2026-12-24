@@ -265,17 +265,17 @@
 
 <body>
 
-@php
-    $backgroundPath = public_path('public/images/certificate_template_bg.png');
-
-    $backgroundImage = 'file://' . str_replace('\\', '/', $backgroundPath);
-@endphp
 
 <div class="certificate-page">
 
     {{-- Original A4 certificate background --}}
-    <img
+    <!-- <img
         src="{{ public_path('images/certificate_template.png') }}"
+        class="certificate-background"
+    > -->
+
+     <img
+        src="{{ public_path('images/certificate_template_bg.png') }}"
         class="certificate-background"
     >
 
