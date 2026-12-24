@@ -94,7 +94,7 @@
             letter-spacing: 1px;
             text-align: center;
             font-family: "Times New Roman", Times, serif;
-            font-size: 12pt;
+            font-size: 11pt;
             color: #333333;
         }
 
@@ -102,7 +102,7 @@
             position: absolute;
             z-index: 2;
             top: 117mm;
-            left: 67mm;
+            left: 68mm;
             width: 257mm;
 
             text-align: center;
