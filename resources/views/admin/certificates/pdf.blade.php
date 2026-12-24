@@ -102,7 +102,7 @@
             position: absolute;
             z-index: 2;
             top: 117mm;
-            left: 69mm;
+            left: 67mm;
             width: 257mm;
 
             text-align: center;
@@ -288,7 +288,7 @@
     <div class="to-date">
        to {{ $certificate->to_date
             ? \Carbon\Carbon::parse($certificate->to_date)->format('d-M-Y')
-            : '' }}  (726 HRS)
+            : '' }} <strong>(726 HRS)</strong>
     </div>
 
     {{-- Certificate Number --}}
