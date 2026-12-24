@@ -173,7 +173,7 @@
             line-height: 1.5; 
             text-align: center;
             font-family: "Times New Roman", Times, serif;
-            font-size: 12pt;
+            font-size: 11pt;
             color: #333333;
         }
 
