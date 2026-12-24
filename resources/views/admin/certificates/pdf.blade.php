@@ -141,7 +141,7 @@
             position: absolute;
             z-index: 2;
             top: 142mm;
-            left: -15mm;
+            left: 15mm;
             width: 257mm;
             letter-spacing: 1px;
             text-align: center;
