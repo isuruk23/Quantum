@@ -233,7 +233,7 @@
 
     {{-- Course Name --}}
     <div class="course-name">
-        {{ $certificate->course_name }} 
+        {{ $certificate->course_name }} b
     </div>
 
     {{-- Completion Date --}}
