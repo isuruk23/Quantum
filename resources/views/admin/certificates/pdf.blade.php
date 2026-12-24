@@ -74,7 +74,7 @@
         .course-para-1{
             position: absolute;
             z-index: 2;
-            top: 100mm;
+            top: 110mm;
             left: 20mm;
             width: 257mm;
             letter-spacing: 1px;
