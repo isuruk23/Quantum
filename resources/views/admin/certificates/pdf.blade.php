@@ -43,8 +43,8 @@
          .approvel{
             position: absolute;
             z-index: 2;
-            top: 55mm;
-            left: 100mm;
+            top: 57mm;
+            right: 100mm;
             width: 257mm;
             text-align: center;
             font-family: "Times New Roman", Times, serif;
