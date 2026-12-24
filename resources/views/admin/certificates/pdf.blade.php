@@ -106,7 +106,7 @@
             letter-spacing: 1px;
             text-align: center;
             font-family: "Times New Roman", Times, serif;
-            font-size: 11pt;
+            font-size: 10pt;
             color: #333333;
         }
 
