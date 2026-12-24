@@ -166,7 +166,7 @@
         .sign1{
             position: absolute;
             z-index: 2;
-            bottom: 70mm;
+            bottom: 40mm;
             left: -40mm;
             width: 257mm;
 
