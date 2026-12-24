@@ -89,7 +89,7 @@
             position: absolute;
             z-index: 2;
             top: 130mm;
-            left: 20mm;
+            left: 50mm;
             width: 130mm;
             letter-spacing: 1px;
             text-align: center;
@@ -266,7 +266,7 @@
     This cerfiticate is issued to
     </div>
     <div class="course-para-2">
-    This  Training Course Complies with the provisions of Paragraph.</br> 4 of the standards A 3.2 of MLC 2006
+    This  Training Course Complies with the provisions of </br> Paragraph. 4 of the standards A 3.2 of MLC 2006
     </div>
 
     {{-- Completion Date --}}
