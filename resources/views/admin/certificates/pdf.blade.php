@@ -61,14 +61,14 @@
         .course-name {
             position: absolute;
             z-index: 2;
-            top: 130mm;
+            top: 40mm;
             left: 20mm;
             width: 257mm;
 
             text-align: center;
             font-family: "Times New Roman", Times, serif;
             font-size: 19pt;
-            color: #172554;
+            color: #000;
         }
 
         .passport-number{
