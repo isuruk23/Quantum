@@ -177,6 +177,34 @@
             color: #333333;
         }
 
+        .sign2{
+            position: absolute;
+            z-index: 2;
+            bottom: 42mm;
+            left: 30mm;
+            width: 257mm;
+            letter-spacing: 1px;
+            line-height: 1.5; 
+            text-align: center;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 11pt;
+            color: #333333;
+        }
+
+        .sign3{
+            position: absolute;
+            z-index: 2;
+            bottom: 42mm;
+            left: 100mm;
+            width: 257mm;
+            letter-spacing: 1px;
+            line-height: 1.5; 
+            text-align: center;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 11pt;
+            color: #333333;
+        }
+
         /* Certificate number - optional */
         .certificate-number {
             position: absolute;
@@ -306,8 +334,18 @@
     </div>
 
     <div class="sign1">
-        <p style="line-height: 1.5;">..............................................</p>
+        <p style="line-height: 1.5;">.................................................</p>
         <strong>Head of Academics</strong>
+    </div>
+
+    <div class="sign2">
+        <p style="line-height: 1.5;">........................................</p>
+        <strong>Managing Director / Director</strong>
+    </div>
+
+    <div class="sign3">
+        <p style="line-height: 1.5;">........................................</p>
+        <strong>Signature of the Holder</strong>
     </div>
 
     {{-- Certificate Number --}}
