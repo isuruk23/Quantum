@@ -152,7 +152,7 @@
          .from-date {
             position: absolute;
             z-index: 2;
-            top: 142mm;
+            top: 140mm;
             left: 30mm;
             width: 257mm;
             letter-spacing: 1px;
