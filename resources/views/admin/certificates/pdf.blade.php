@@ -40,6 +40,20 @@
             z-index: 1;
         }
 
+         .approvel{
+            position: absolute;
+            z-index: 2;
+            top: 20mm;
+            left: -45mm;
+            width: 257mm;
+            letter-spacing: 1px;
+            line-height: 1.5; 
+            text-align: center;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 11pt;
+            color: #333333;
+        }
+
         /* Student name */
         .student-name {
             position: absolute;
@@ -265,6 +279,12 @@
         src="{{ public_path('images/certificate_template.png') }}"
         class="certificate-background"
     >
+
+    <div class="approvel">
+        <p style="line-height: 1.5;">College Approval  No : MSS/02/2026/018</p>
+        <p style="line-height: 1.5;">Course Approval  No  : PS/COOK/OC9/2026/018</p>
+       
+    </div>
 
     {{-- Student Name --}}
     <div class="student-name">
