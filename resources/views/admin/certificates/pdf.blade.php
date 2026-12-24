@@ -305,7 +305,7 @@
     </div>
 
     <div class="sign1">
-        <p style="line-height: 1.5;">.....................................</p>
+        <p style="line-height: 1.5;">..............................................</p>
         <p style="line-height: 1.5; font-weight: bold;">Head of Academics</p>
     </div>
 
