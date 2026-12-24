@@ -183,7 +183,6 @@
             bottom: 42mm;
             left: 20mm;
             width: 257mm;
-            letter-spacing: 1px;
             line-height: 1.5; 
             text-align: center;
             font-family: "Times New Roman", Times, serif;
@@ -195,7 +194,7 @@
             position: absolute;
             z-index: 2;
             bottom: 42mm;
-            left: 70mm;
+            left: 72mm;
             width: 257mm;
             letter-spacing: 1px;
             line-height: 1.5; 
