@@ -267,7 +267,7 @@
 
 @php
     $backgroundPath = public_path('public/images/certificate_template_bg.png');
-    <!-- $backgroundPath = public_path('public/images/certificate_template.png'); -->
+
     $backgroundImage = 'file://' . str_replace('\\', '/', $backgroundPath);
 @endphp
 
