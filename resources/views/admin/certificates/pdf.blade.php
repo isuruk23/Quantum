@@ -61,7 +61,7 @@
         .course-name {
             position: absolute;
             z-index: 2;
-            top: 65mm;
+            top: 68mm;
             left: 20mm;
             width: 257mm;
             font-weight: 800;
@@ -107,7 +107,7 @@
 
             text-align: center;
             font-family: "Times New Roman", Times, serif;
-            font-size: 12pt;
+            font-size: 13pt;
             color: #333333;
         }
 
@@ -133,7 +133,7 @@
 
             text-align: center;
             font-family: "Times New Roman", Times, serif;
-            font-size: 12pt;
+            font-size: 13pt;
             color: #333333;
         }
 
