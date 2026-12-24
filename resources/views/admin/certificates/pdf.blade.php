@@ -85,6 +85,20 @@
             color: #333333;
         }
 
+        .course-para-2{
+            position: absolute;
+            z-index: 2;
+            top: 130mm;
+            left: 20mm;
+            width: 257mm;
+            letter-spacing: 1px;
+            font-weight: 600;
+            text-align: center;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 13pt;
+            color: #333333;
+        }
+
         .passport-number{
             position: absolute;
             z-index: 2;
@@ -251,6 +265,9 @@
     </div>
     <div class="course-para-1">
     This cerfiticate is issued to
+    </div>
+    <div class="course-para-2">
+    This  Training Course Complies with the provisions of Paragraph.4 of the standards A 3.2 of MLC 2006
     </div>
 
     {{-- Completion Date --}}
