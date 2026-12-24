@@ -1,6 +1,7 @@
 
 @extends('layouts.web')
 
+
   @section('content')
 <div class="verification-wrapper">
 

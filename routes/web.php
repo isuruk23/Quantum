@@ -22,7 +22,7 @@ use App\Http\Controllers\Admin\StaffLeaveController;
 
 Route::middleware(['auth'])->prefix('admin')->name('admin.')->group(function () {
     Route::get('dashboard', [AdminController::class, 'index'])->name('dashboard');
-    Route::resource('students', StudentController::class);
+    // Route::resource('students', StudentController::class);
     Route::resource('staff', StaffController::class);
     Route::resource('courses', CourseController::class);
     Route::resource('batches', BatchController::class);
@@ -34,6 +34,40 @@ Route::middleware(['auth'])->prefix('admin')->name('admin.')->group(function () 
     Route::resource('payments', PaymentController::class);
     Route::resource('certificates', CertificateController::class);
     Route::resource('staff-leaves', StaffLeaveController::class);
+
+
+    Route::get('/students', [StudentController::class, 'index'])
+        ->name('students.index');
+
+    Route::post('/students', [StudentController::class, 'store'])
+        ->name('students.store');
+
+    Route::put('/students/{student}', [StudentController::class, 'update'])
+    ->name('students.update');
+
+    Route::delete('/students/{student}', [StudentController::class, 'destroy'])
+        ->name('students.destroy');
+
+    Route::get('/students/bulk-import', [StudentController::class, 'bulkImportForm'])
+    ->name('students.bulk-import');
+
+    Route::post('/students/bulk-import', [StudentController::class, 'bulkImport'])
+        ->name('students.bulk-import.store');
+
+    Route::get('/students/bulk-import/template', [StudentController::class, 'downloadTemplate'])
+        ->name('students.bulk-import.template');
+
+    Route::get('/courses', [CourseController::class, 'index'])
+        ->name('courses.index');
+
+    Route::post('/courses', [CourseController::class, 'store'])
+        ->name('courses.store');
+
+    Route::put('/courses/{course}', [CourseController::class, 'update'])
+        ->name('courses.update');
+
+    Route::delete('/courses/{course}', [CourseController::class, 'destroy'])
+        ->name('courses.destroy');
 
 
     Route::get('/certificates', [CertificateController::class, 'index'])

@@ -1,331 +1,118 @@
 <?php
 
-namespace App\Http\Controllers;
+namespace App\Http\Controllers\Admin;
 
-use App\Models\Certificate;
-use App\Models\Enrollment;
-use Barryvdh\DomPDF\Facade\Pdf;
+use App\Http\Controllers\Controller;
+use App\Models\Course;
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Str;
-use Illuminate\Validation\ValidationException;
+use Illuminate\Validation\Rule;
 
-class CertificateController extends Controller
+class CourseController extends Controller
 {
-    /**
-     * Display all issued certificates.
-     */
-    public function index(Request $request)
+   public function index(Request $request)
     {
-        $query = Certificate::query();
+        $courses = Course::orderBy('id', 'desc')->get();
 
-        if ($request->filled('search')) {
-            $search = trim($request->search);
-
-            $query->where(function ($q) use ($search) {
-                $q->where('certificate_no', 'LIKE', "%{$search}%")
-                    ->orWhere('student_name', 'LIKE', "%{$search}%")
-                    ->orWhere('course_name', 'LIKE', "%{$search}%");
-            });
-        }
-
-        $certificates = $query
-            ->orderByDesc('id')
-            ->paginate(15)
-            ->withQueryString();
-
-        return view('admin.certificates.index', compact('certificates'));
+        return view('admin.courses.index', compact('courses'));
     }
 
-
-    /**
-     * Show completed enrollments eligible for certificate issuance.
-     */
-    public function create()
-    {
-        $enrollments = Enrollment::with([
-            'student',
-            'batch.course'
-        ])
-            ->where('status', 'Completed')
-            ->whereNotExists(function ($query) {
-                $query->select(DB::raw(1))
-                    ->from('certificates')
-                    ->whereColumn(
-                        'certificates.enrollment_id',
-                        'enrollments.id'
-                    );
-            })
-            ->orderByDesc('id')
-            ->get();
-
-        return view('admin.certificates.create', compact('enrollments'));
-    }
-
-
-    /**
-     * Store / issue a new certificate.
-     */
     public function store(Request $request)
     {
         $validated = $request->validate([
-            'enrollment_id' => [
+            'course_code' => [
                 'required',
-                'integer',
-                'exists:enrollments,id'
-            ],
-
-            'issue_date' => [
-                'required',
-                'date'
-            ],
-
-            'completion_date' => [
-                'required',
-                'date',
-                'before_or_equal:issue_date'
-            ],
-
-            'grade' => [
-                'nullable',
                 'string',
-                'max:10'
+                'max:20',
+                'unique:courses,course_code',
             ],
-
-            'final_marks' => [
-                'nullable',
-                'numeric',
-                'min:0',
-                'max:100'
+            'course_name' => 'required|string|max:100',
+            'duration_value' => 'nullable|integer|min:1',
+            'duration_unit' => [
+                'required',
+                Rule::in(['Days', 'Months', 'Years']),
             ],
-
-            'certificate_text' => [
-                'nullable',
-                'string'
+            'total_fee' => 'nullable|numeric|min:0|max:99999999.99',
+            'registration_fee' => 'required|numeric|min:0|max:99999999.99',
+            'payment_plan_type' => [
+                'required',
+                Rule::in(['Full', 'Auto', 'Custom']),
+            ],
+            'installment_count' => 'required|integer|min:1',
+            'description' => 'nullable|string',
+            'status' => [
+                'required',
+                Rule::in(['Active', 'Inactive']),
             ],
         ]);
 
-        $certificate = DB::transaction(function () use ($validated) {
+        if ($validated['payment_plan_type'] === 'Full') {
+            $validated['installment_count'] = 1;
+        }
 
-            /*
-             * Lock the enrollment while issuing the certificate.
-             */
-            $enrollment = Enrollment::with([
-                'student',
-                'batch.course'
-            ])
-                ->where('id', $validated['enrollment_id'])
-                ->lockForUpdate()
-                ->firstOrFail();
-
-            /*
-             * Only completed enrollments are eligible.
-             */
-            if ($enrollment->status !== 'Completed') {
-                throw ValidationException::withMessages([
-                    'enrollment_id' => 'You can only issue certificates for completed enrollments.'
-                ]);
-            }
-
-            /*
-             * Prevent duplicate certificates.
-             */
-            $existingCertificate = Certificate::where(
-                'enrollment_id',
-                $enrollment->id
-            )->exists();
-
-            if ($existingCertificate) {
-                throw ValidationException::withMessages([
-                    'enrollment_id' => 'A certificate has already been issued for this enrollment.'
-                ]);
-            }
-
-            /*
-             * Check student information.
-             */
-            if (!$enrollment->student) {
-                throw ValidationException::withMessages([
-                    'enrollment_id' => 'Student information was not found.'
-                ]);
-            }
-
-            /*
-             * Check batch and course information.
-             */
-            if (!$enrollment->batch || !$enrollment->batch->course) {
-                throw ValidationException::withMessages([
-                    'enrollment_id' => 'Batch or course information was not found.'
-                ]);
-            }
-
-            $student = $enrollment->student;
-            $course = $enrollment->batch->course;
-
-            $studentName = trim(
-                $student->first_name . ' ' . $student->last_name
-            );
-
-            $courseName = $course->course_name;
-
-            /*
-             * Generate unique certificate number.
-             * Example: QSMS-2026-A8F42B91
-             */
-            do {
-                $certificateNo = 'QSMS-' .
-                    date('Y') . '-' .
-                    strtoupper(Str::random(8));
-
-            } while (
-                Certificate::where(
-                    'certificate_no',
-                    $certificateNo
-                )->exists()
-            );
-
-            /*
-             * Get issuer name from authenticated user.
-             */
-            $user = auth()->user();
-
-            $issuedBy = 'Administration';
-
-            if ($user) {
-                $name = $user->getAttribute('name');
-
-                if (empty($name)) {
-                    $name = trim(
-                        ($user->getAttribute('first_name') ?? '') . ' ' .
-                        ($user->getAttribute('last_name') ?? '')
-                    );
-                }
-
-                if (!empty($name)) {
-                    $issuedBy = $name;
-                }
-            }
-
-            /*
-             * Default certificate text.
-             */
-            $certificateText = $validated['certificate_text']
-                ?? 'This is to certify that the above-named student has successfully completed the course.';
-
-            /*
-             * Save certificate.
-             */
-            return Certificate::create([
-
-                'enrollment_id' => $enrollment->id,
-
-                'student_name' => $studentName,
-
-                'course_name' => $courseName,
-
-                'certificate_no' => $certificateNo,
-
-                'issue_date' => $validated['issue_date'],
-
-                'completion_date' => $validated['completion_date'],
-
-                'grade' => $validated['grade'] ?? null,
-
-                'final_marks' => $validated['final_marks'] ?? null,
-
-                'issued_by' => $issuedBy,
-
-                'certificate_text' => $certificateText,
-
-                'qr_code' => null,
-
-                'uploaded_to_website' => 0,
-
-                'upload_date' => null,
-
-            ]);
-        });
+        Course::create($validated);
 
         return redirect()
-            ->route('admin.certificates.show', $certificate->id)
-            ->with('success', 'Certificate issued successfully.');
+            ->route('admin.courses.index')
+            ->with('success', 'Course created successfully.');
     }
 
-
-    /**
-     * Display certificate details.
-     */
-    public function show($id)
+    public function update(Request $request, $course)
     {
-        $certificate = Certificate::with([
-            'enrollment.student',
-            'enrollment.batch.course'
-        ])->findOrFail($id);
+        $course = Course::findOrFail($course);
 
-        return view(
-            'admin.certificates.show',
-            compact('certificate')
-        );
-    }
+        $validated = $request->validate([
+            'course_code' => [
+                'required',
+                'string',
+                'max:20',
+                Rule::unique('courses', 'course_code')->ignore($course->id),
+            ],
+            'course_name' => 'required|string|max:100',
+            'duration_value' => 'nullable|integer|min:1',
+            'duration_unit' => [
+                'required',
+                Rule::in(['Days', 'Months', 'Years']),
+            ],
+            'total_fee' => 'nullable|numeric|min:0|max:99999999.99',
+            'registration_fee' => 'required|numeric|min:0|max:99999999.99',
+            'payment_plan_type' => [
+                'required',
+                Rule::in(['Full', 'Auto', 'Custom']),
+            ],
+            'installment_count' => 'required|integer|min:1',
+            'description' => 'nullable|string',
+            'status' => [
+                'required',
+                Rule::in(['Active', 'Inactive']),
+            ],
+        ]);
 
+        if ($validated['payment_plan_type'] === 'Full') {
+            $validated['installment_count'] = 1;
+        }
 
-    /**
-     * Generate and display certificate PDF in browser.
-     */
-    public function pdf($id)
-    {
-        $certificate = Certificate::with([
-            'enrollment.student',
-            'enrollment.batch.course'
-        ])->findOrFail($id);
-
-        $pdf = Pdf::loadView(
-            'admin.certificates.pdf',
-            compact('certificate')
-        );
-
-        $pdf->setPaper('a4', 'landscape');
-
-        return $pdf->stream(
-            $certificate->certificate_no . '.pdf'
-        );
-    }
-
-
-    /**
-     * Download certificate PDF.
-     */
-    public function download($id)
-    {
-        $certificate = Certificate::with([
-            'enrollment.student',
-            'enrollment.batch.course'
-        ])->findOrFail($id);
-
-        $pdf = Pdf::loadView(
-            'admin.certificates.pdf',
-            compact('certificate')
-        );
-
-        $pdf->setPaper('a4', 'landscape');
-
-        return $pdf->download(
-            $certificate->certificate_no . '.pdf'
-        );
-    }
-
-
-    /**
-     * Delete an issued certificate.
-     */
-    public function destroy($id)
-    {
-        $certificate = Certificate::findOrFail($id);
-
-        $certificate->delete();
+        $course->update($validated);
 
         return redirect()
-            ->route('admin.certificates.index')
-            ->with('success', 'Certificate deleted successfully.');
+            ->route('admin.courses.index')
+            ->with('success', 'Course updated successfully.');
+    }
+
+    public function destroy($course)
+    {
+        $course = Course::findOrFail($course);
+
+        // Prevent deleting a course that is already assigned to batches.
+        if ($course->batches()->exists()) {
+            return redirect()
+                ->route('admin.courses.index')
+                ->with('error', 'This course cannot be deleted because it is assigned to one or more batches.');
+        }
+
+        $course->delete();
+
+        return redirect()
+            ->route('admin.courses.index')
+            ->with('success', 'Course deleted successfully.');
     }
 }

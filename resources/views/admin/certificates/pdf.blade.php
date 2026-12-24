@@ -206,7 +206,7 @@
      {{-- From Date --}}
     <div class="date-of-birth">
         {{ $date_of_birth
-            ? \Carbon\Carbon::parse($date_of_birth)->format('d - M - Y')
+            ? \Carbon\Carbon::parse($date_of_birth)->format('d-M-Y')
             : '' }}
     </div>
 
