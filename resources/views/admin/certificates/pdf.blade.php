@@ -305,8 +305,8 @@
     </div>
 
     <div class="sign1">
-        <p>.....................................</p>
-        <p>Head of Academics</p>
+        <p style="line-height: 1.5;">.....................................</p>
+        <p style="line-height: 1.5;">Head of Academics</p>
     </div>
 
     {{-- Certificate Number --}}
