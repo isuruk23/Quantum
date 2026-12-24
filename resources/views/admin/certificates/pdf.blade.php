@@ -47,7 +47,7 @@
             left: 80mm;
             width: 257mm;
             letter-spacing: 1px;
-            line-height: 1.5; 
+            line-height: 0.5; 
             text-align: center;
             font-family: "Times New Roman", Times, serif;
             font-size: 11pt;
