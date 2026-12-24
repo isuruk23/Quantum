@@ -178,7 +178,7 @@
         .sign1{
             position: absolute;
             z-index: 2;
-            bottom: 42mm;
+            bottom: 48mm;
             left: -45mm;
             width: 257mm;
             letter-spacing: 1px;
@@ -192,7 +192,7 @@
         .sign2{
             position: absolute;
             z-index: 2;
-            bottom: 42mm;
+            bottom: 48mm;
             left: 20mm;
             width: 257mm;
             line-height: 1.5; 
@@ -205,7 +205,7 @@
         .sign3{
             position: absolute;
             z-index: 2;
-            bottom: 42mm;
+            bottom: 48mm;
             left: 72mm;
             width: 257mm;
             letter-spacing: 1px;
@@ -220,7 +220,7 @@
         .certificate-number {
             position: absolute;
             z-index: 2;
-            bottom: 30mm;
+            bottom: 40mm;
             right: 80mm;
 
             font-family: "Times New Roman", Times, serif;
@@ -232,7 +232,7 @@
         .date-issued {
             position: absolute;
             z-index: 2;
-            bottom: 30mm;
+            bottom: 60mm;
             left: 50mm;
 
             font-family: "Times New Roman", Times, serif;
