@@ -218,13 +218,13 @@
 
      {{-- From Date --}}
     <div class="date-of-birth">
-        {{ $date_of_birth
+       <strong>Date of Birth:</strong> {{ $date_of_birth
             ? \Carbon\Carbon::parse($date_of_birth)->format('d-M-Y')
             : '' }}
     </div>
 
     <div class="passport-number">
-        {{ $certificate->enrollment->student->passport_no }}
+        <strong>Holder of PP No:</strong> {{ $certificate->enrollment->student->passport_no }}
     </div>
 
     <div class="profile-photo">
