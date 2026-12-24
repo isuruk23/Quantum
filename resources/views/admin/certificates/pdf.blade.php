@@ -89,7 +89,7 @@
             position: absolute;
             z-index: 2;
             top: 130mm;
-            left: 50mm;
+            left: 80mm;
             width: 130mm;
             letter-spacing: 1px;
             text-align: center;
