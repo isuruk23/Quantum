@@ -74,10 +74,10 @@
         .course-para-1{
             position: absolute;
             z-index: 2;
-            top: 90mm;
+            top: 100mm;
             left: 20mm;
             width: 257mm;
-
+            letter-spacing: 1px;
             text-align: center;
             font-family: "Times New Roman", Times, serif;
             font-size: 13pt;
