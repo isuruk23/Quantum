@@ -353,11 +353,11 @@
     </div>
 
     <div class="certificate-number">
-        {{ $certificate->certificate_no }}
+        Issuing Authority Serial No : QIC/PS/COOK/MLC/726/{{ $certificate->certificate_no }}
     </div>
 
     {{-- Date Issued --}}
-    <div class="date-issued">
+    <div class="date-issued"> Date of Issue :
         {{ $certificate->issue_date
             ? \Carbon\Carbon::parse($certificate->issue_date)->format('d/m/Y')
             : '' }}
