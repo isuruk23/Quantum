@@ -67,7 +67,7 @@
 
             text-align: center;
             font-family: "Times New Roman", Times, serif;
-            font-size: 19pt;
+            font-size: 23pt;
             color: #000;
         }
 
@@ -233,7 +233,7 @@
 
     {{-- Course Name --}}
     <div class="course-name">
-        {{ $certificate->course_name }} b
+        {{ $certificate->course_name }} CERTIFICATE OF TRAINING in SHIP’S COOK TRAINING COURSE
     </div>
 
     {{-- Completion Date --}}
