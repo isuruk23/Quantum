@@ -181,7 +181,7 @@
             position: absolute;
             z-index: 2;
             bottom: 42mm;
-            left: 30mm;
+            left: 20mm;
             width: 257mm;
             letter-spacing: 1px;
             line-height: 1.5; 
@@ -195,7 +195,7 @@
             position: absolute;
             z-index: 2;
             bottom: 42mm;
-            left: 100mm;
+            left: 70mm;
             width: 257mm;
             letter-spacing: 1px;
             line-height: 1.5; 
@@ -339,12 +339,12 @@
     </div>
 
     <div class="sign2">
-        <p style="line-height: 1.5;">........................................</p>
+        <p style="line-height: 1.5;">................................</p>
         <strong>Managing Director / Director</strong>
     </div>
 
     <div class="sign3">
-        <p style="line-height: 1.5;">........................................</p>
+        <p style="line-height: 1.5;">...............................</p>
         <strong>Signature of the Holder</strong>
     </div>
 
