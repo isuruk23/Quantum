@@ -141,9 +141,9 @@
             position: absolute;
             z-index: 2;
             top: 142mm;
-            left: 20mm;
+            left: 0mm;
             width: 257mm;
-
+            letter-spacing: 1px;
             text-align: center;
             font-family: "Times New Roman", Times, serif;
             font-size: 12pt;
@@ -154,7 +154,7 @@
             position: absolute;
             z-index: 2;
             top: 142mm;
-            left: 53mm;
+            left: 33mm;
             width: 257mm;
 
             text-align: center;
