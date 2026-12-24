@@ -44,7 +44,7 @@
             position: absolute;
             z-index: 2;
             top: 46mm;
-            right: -12mm;
+            right: -8mm;
             width: 100mm;
             text-align: left;
             font-family: "Times New Roman", Times, serif;
