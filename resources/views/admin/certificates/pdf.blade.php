@@ -153,7 +153,7 @@
             position: absolute;
             z-index: 2;
             top: 142mm;
-            left: 40mm;
+            left: 30mm;
             width: 257mm;
             letter-spacing: 1px;
             text-align: center;
@@ -220,7 +220,7 @@
         .certificate-number {
             position: absolute;
             z-index: 2;
-            bottom: 26mm;
+            bottom: 30mm;
             right: 80mm;
 
             font-family: "Times New Roman", Times, serif;
@@ -232,7 +232,7 @@
         .date-issued {
             position: absolute;
             z-index: 2;
-            bottom: 26mm;
+            bottom: 30mm;
             left: 50mm;
 
             font-family: "Times New Roman", Times, serif;
