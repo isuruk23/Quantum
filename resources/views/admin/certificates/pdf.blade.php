@@ -43,7 +43,7 @@
          .approvel{
             position: absolute;
             z-index: 2;
-            top: 46mm;
+            top: 47mm;
             right: -8mm;
             width: 100mm;
             text-align: left;
@@ -113,7 +113,7 @@
         .passport-number{
             position: absolute;
             z-index: 2;
-            top: 117mm;
+            top: 118mm;
             left: 68mm;
             width: 257mm;
 
@@ -139,7 +139,7 @@
         .date-of-birth{
             position: absolute;
             z-index: 2;
-            top: 117mm;
+            top: 118mm;
             left: -40mm;
             width: 257mm;
 
