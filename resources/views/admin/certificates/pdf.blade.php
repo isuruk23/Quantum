@@ -43,8 +43,8 @@
          .approvel{
             position: absolute;
             z-index: 2;
-            top: 20mm;
-            left: -45mm;
+            top: 60mm;
+            left: 80mm;
             width: 257mm;
             letter-spacing: 1px;
             line-height: 1.5; 
