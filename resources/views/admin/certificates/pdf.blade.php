@@ -100,7 +100,7 @@
         .course-para-2{
             position: absolute;
             z-index: 2;
-            top: 128mm;
+            top: 126mm;
             left: 90mm;
             width: 130mm;
             letter-spacing: 1px;
