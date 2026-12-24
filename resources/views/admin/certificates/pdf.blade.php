@@ -90,11 +90,11 @@
             z-index: 2;
             top: 130mm;
             left: 20mm;
-            width: 100mm;
+            width: 130mm;
             letter-spacing: 1px;
             text-align: center;
             font-family: "Times New Roman", Times, serif;
-            font-size: 13pt;
+            font-size: 12pt;
             color: #333333;
         }
 
