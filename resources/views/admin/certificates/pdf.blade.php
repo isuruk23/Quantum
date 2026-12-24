@@ -345,7 +345,7 @@
     
       to: {{ $certificate->to_date
             ? \Carbon\Carbon::parse($certificate->to_date)->format('d-M-Y')
-            : '' }}                        <strong style="margin-left: 200px;">(726 HRS)</strong>
+            : '' }}                        <strong style="margin-left: 20px;">(726 HRS)</strong>
     </div>
 
     <div class="sign1">
