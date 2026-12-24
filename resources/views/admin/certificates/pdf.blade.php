@@ -281,7 +281,7 @@
 
     <div class="approvel">
         <p>College Approval  No : MSS/02/2026/018</p>
-        <p>Course Approval  No  : PS/COOK/OC9/2026/018</p>
+        <p>Course Approval  No &nbsp;: PS/COOK/OC9/2026/018</p>
        
     </div>
 
