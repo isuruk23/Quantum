@@ -61,10 +61,10 @@
         .course-name {
             position: absolute;
             z-index: 2;
-            top: 70mm;
+            top: 80mm;
             left: 20mm;
             width: 257mm;
-            text-weight: bold;
+            font-weight: 800;
             text-align: center;
             font-family: "Times New Roman", Times, serif;
             font-size: 20pt;
@@ -74,7 +74,7 @@
         .course-para-1{
             position: absolute;
             z-index: 2;
-            top: 110mm;
+            top: 105mm;
             left: 20mm;
             width: 257mm;
             letter-spacing: 1px;
