@@ -166,7 +166,7 @@
         .sign1{
             position: absolute;
             z-index: 2;
-            bottom: 40mm;
+            bottom: 42mm;
             left: -45mm;
             width: 257mm;
             letter-spacing: 1px;
