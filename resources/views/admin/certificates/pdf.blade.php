@@ -339,9 +339,9 @@
     {{-- From Date --}}
     <div class="from-date">
                    
-       <span > Training Programme held from : {{ $certificate->from_date
+        Training Programme held from : {{ $certificate->from_date
             ? \Carbon\Carbon::parse($certificate->from_date)->format('d-M-Y')
-            : '' }}</span> 
+            : '' }} 
     </div>
 
     {{-- To Date --}}
