@@ -163,6 +163,19 @@
             color: #333333;
         }
 
+        .sign1{
+            position: absolute;
+            z-index: 2;
+            top: 117mm;
+            left: -40mm;
+            width: 257mm;
+
+            text-align: center;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 13pt;
+            color: #333333;
+        }
+
         /* Certificate number - optional */
         .certificate-number {
             position: absolute;
@@ -289,6 +302,11 @@
       <span style="margin-left: 100px; margin-right: 100px;">to:</span> {{ $certificate->to_date
             ? \Carbon\Carbon::parse($certificate->to_date)->format('d-M-Y')
             : '' }}                        <strong style="margin-left: 180px;">(726 HRS)</strong>
+    </div>
+
+    <div class="sign1">
+        <p>....................</p>
+        <p>Head of Academics</p>
     </div>
 
     {{-- Certificate Number --}}
