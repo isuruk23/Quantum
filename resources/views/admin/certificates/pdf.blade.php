@@ -61,7 +61,7 @@
         .course-name {
             position: absolute;
             z-index: 2;
-            top: 60mm;
+            top: 70mm;
             left: 20mm;
             width: 257mm;
             text-weight: bold;
@@ -69,6 +69,19 @@
             font-family: "Times New Roman", Times, serif;
             font-size: 20pt;
             color: #000;
+        }
+
+        .course-para-1{
+            position: absolute;
+            z-index: 2;
+            top: 90mm;
+            left: 20mm;
+            width: 257mm;
+
+            text-align: center;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 13pt;
+            color: #333333;
         }
 
         .passport-number{
@@ -233,7 +246,10 @@
 
     {{-- Course Name --}}
     <div class="course-name">
-        {{ $certificate->course_name }} CERTIFICATE OF TRAINING in SHIP’S COOK TRAINING COURSE
+        {{ $certificate->course_name }} CERTIFICATE OF TRAINING </br>in </br>SHIP’S COOK TRAINING COURSE
+    </div>
+    <div class="course-para-1">
+    This cerfiticate is issued to
     </div>
 
     {{-- Completion Date --}}
