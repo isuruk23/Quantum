@@ -346,7 +346,7 @@
 
     {{-- To Date --}}
     <div class="to-date">
-      <span style="margin-left: 100px; margin-right: 100px;">to:</span> {{ $certificate->to_date
+      <span>to:</span> {{ $certificate->to_date
             ? \Carbon\Carbon::parse($certificate->to_date)->format('d-M-Y')
             : '' }}                        <strong style="margin-left: 200px;">(726 HRS)</strong>
     </div>
