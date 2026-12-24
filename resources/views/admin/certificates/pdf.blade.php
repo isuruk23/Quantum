@@ -169,7 +169,7 @@
             bottom: 40mm;
             left: -40mm;
             width: 257mm;
-
+            letter-spacing: 1px;
             text-align: center;
             font-family: "Times New Roman", Times, serif;
             font-size: 13pt;
@@ -306,7 +306,7 @@
 
     <div class="sign1">
         <p style="line-height: 1.5;">.....................................</p>
-        <p style="line-height: 1.5;">Head of Academics</p>
+        <p style="line-height: 1.5; font-weight: bold;">Head of Academics</p>
     </div>
 
     {{-- Certificate Number --}}
