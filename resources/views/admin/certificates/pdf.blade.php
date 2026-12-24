@@ -232,7 +232,7 @@
         .date-issued {
             position: absolute;
             z-index: 2;
-            bottom: 60mm;
+            bottom: 40mm;
             left: 50mm;
 
             font-family: "Times New Roman", Times, serif;
