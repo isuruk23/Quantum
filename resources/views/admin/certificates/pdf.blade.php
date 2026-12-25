@@ -375,7 +375,7 @@
     {{-- Date Issued --}}
     <div class="date-issued"> Date of Issue :
         {{ $certificate->issue_date
-            ? \Carbon\Carbon::parse($certificate->issue_date)->format('d/m/Y')
+            ? \Carbon\Carbon::parse($certificate->issue_date)->format('d-M-Y')
             : '' }}
     </div>
 </div>
