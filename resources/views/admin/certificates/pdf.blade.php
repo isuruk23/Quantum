@@ -206,7 +206,7 @@
             position: absolute;
             z-index: 2;
             bottom: 48mm;
-            left: 72mm;
+            left: 75mm;
             width: 257mm;
             letter-spacing: 1px;
             line-height: 1.5; 
