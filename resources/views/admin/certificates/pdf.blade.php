@@ -58,8 +58,8 @@
             z-index: 2;
 
             /* Adjust these values to match your original template */
-            top: 108mm;
-            left: 50mm;
+            top: 105mm;
+            left: 51mm;
             width: 200mm;
 
             text-align: center;
