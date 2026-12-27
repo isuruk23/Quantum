@@ -59,7 +59,7 @@
 
             /* Adjust these values to match your original template */
             top: 108mm;
-            left: 40mm;
+            left: 50mm;
             width: 200mm;
 
             text-align: center;
