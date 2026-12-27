@@ -60,7 +60,7 @@
             /* Adjust these values to match your original template */
             top: 108mm;
             left: 20mm;
-            width: 257mm;
+            width: 200mm;
 
             text-align: center;
             font-family: "Times New Roman", Times, serif;
