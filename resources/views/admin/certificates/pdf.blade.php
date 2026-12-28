@@ -350,7 +350,7 @@
 
     <div class="sign1">
         <p style="line-height: 1.5;">.................................................</p>
-        <strong>Head of Academics</strong>
+        <strong>Head of Academics / Admin & Operations</strong>
     </div>
 
     <div class="sign2">
