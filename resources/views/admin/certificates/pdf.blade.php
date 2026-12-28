@@ -274,11 +274,11 @@
         src="{{ public_path('images/certificate_template.png') }}"
         class="certificate-background"
     > -->
-<!-- 
+
      <img
         src="{{ public_path('images/certificate_template_bg.png') }}"
         class="certificate-background"
-    > -->
+    >
 
     <div class="approvel">
         <p>College Approval  No : MSS/02/2026/018</p>
