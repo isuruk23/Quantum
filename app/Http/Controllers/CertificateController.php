@@ -347,7 +347,7 @@ class CertificateController extends Controller
             ])
             ->first();
 
-           
+    
 
         if (!$certificate) {
             return view('certificates_verify', [
@@ -386,7 +386,7 @@ class CertificateController extends Controller
         ])
         ->where('certificate_no', $certificate_no)
         ->first();
-
+       
         if (!$certificate) {
             return response()->json([
                 'success' => false,
@@ -417,7 +417,7 @@ class CertificateController extends Controller
 
                 'name' => $certificate->student_name,
 
-                'program' => $certificate->course_name,
+                'program' => $certificate->enrollment->batch->course->course_name ?? '-',
 
                 'passport_number' => $passportNumber,
 

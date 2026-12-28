@@ -91,7 +91,7 @@
           <ul class="list-unstyled small">
             <li class="mb-2"><i class="fas fa-map-marker-alt me-2" style="color: var(--accent-gold);"></i>Kurunegala, Sri Lanka</li>
             <li class="mb-2"><i class="fas fa-phone me-2" style="color: var(--accent-gold);"></i>+94 37 220 2250</li>
-            <li class="mb-2"><i class="fas fa-envelope me-2" style="color: var(--accent-gold);"></i>operations@quantumcampus.lk</li>
+            <li class="mb-2"><i class="fas fa-envelope me-2" style="color: var(--accent-gold);"></i>operations@quantuminternationalcampus.lk</li>
           </ul>
         </div>
       </div>
