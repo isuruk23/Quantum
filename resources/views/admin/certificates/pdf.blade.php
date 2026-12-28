@@ -229,7 +229,7 @@
             right: 80mm;
 
             font-family: "Times New Roman", Times, serif;
-            font-size: 11pt;
+            font-size: 10pt;
             color: #333333;
         }
 
@@ -241,7 +241,7 @@
             left: 50mm;
 
             font-family: "Times New Roman", Times, serif;
-            font-size: 11pt;
+            font-size: 10pt;
             color: #333333;
         }
         .profile-photo {
