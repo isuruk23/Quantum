@@ -226,7 +226,7 @@
             position: absolute;
             z-index: 2;
             bottom: 14mm;
-            right: 90mm;
+            right: 70mm;
 
             font-family: "Times New Roman", Times, serif;
             font-size: 10pt;
