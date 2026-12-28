@@ -229,7 +229,7 @@
             right: 80mm;
 
             font-family: "Times New Roman", Times, serif;
-            font-size: 11pt;
+            font-size: 10pt;
             color: #333333;
         }
 
@@ -237,7 +237,7 @@
         .date-issued {
             position: absolute;
             z-index: 2;
-            bottom: 15mm;
+            bottom: 14mm;
             left: 50mm;
 
             font-family: "Times New Roman", Times, serif;
