@@ -333,9 +333,7 @@
 
     {{-- Completion Date --}}
     <div class="completion-date">
-        {{ $certificate->completion_date
-            ? \Carbon\Carbon::parse($certificate->completion_date)->format('d-M-Y')
-            : '' }}
+     
     </div>
 
     {{-- From Date --}}
