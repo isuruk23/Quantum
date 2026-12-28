@@ -350,11 +350,11 @@
 
     <div class="sign1">
         <p style="line-height: 1.5;">.................................................</p>
-        <strong>Head of Academics / Admin & Operations Manager</strong>
+        <strong>Head of Academics /</br> Admin & Operations Manager</strong>
     </div>
 
     <div class="sign2">
-        <p style="line-height: 1.5;">................................</p>
+        <p style="line-height: 1.5;">....................................</p>
         <strong>Managing Director / Director</strong>
     </div>
 
