@@ -226,7 +226,7 @@
             position: absolute;
             z-index: 2;
             bottom: 14mm;
-            right: 60mm;
+            right: 65mm;
 
             font-family: "Times New Roman", Times, serif;
             font-size: 10pt;
@@ -279,10 +279,10 @@
         class="certificate-background"
     > -->
 
-     <img
+     <!-- <img
         src="{{ public_path('images/certificate_template_bg.png') }}"
         class="certificate-background"
-    >
+    > -->
 
     <div class="approvel">
         <p>College Approval  No : MSS/02/2026/018</p>
