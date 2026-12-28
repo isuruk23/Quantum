@@ -189,26 +189,28 @@
             font-family: "Times New Roman", Times, serif;
             font-size: 11pt;
             color: #333333;
+            line-height: 1;
         }
 
         .sign2{
             position: absolute;
             z-index: 2;
             bottom: 25mm;
-            left: 40mm;
+            left: 20mm;
             width: 257mm;
             line-height: 1.5; 
             text-align: center;
             font-family: "Times New Roman", Times, serif;
             font-size: 11pt;
             color: #333333;
+            line-height: 1;
         }
 
         .sign3{
             position: absolute;
             z-index: 2;
             bottom: 25mm;
-            left: 110mm;
+            left: 90mm;
             width: 257mm;
             letter-spacing: 1px;
             line-height: 1.5; 
@@ -216,6 +218,7 @@
             font-family: "Times New Roman", Times, serif;
             font-size: 11pt;
             color: #333333;
+            line-height: 1;
         }
 
         /* Certificate number - optional */
