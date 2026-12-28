@@ -108,6 +108,7 @@
             font-family: "Times New Roman", Times, serif;
             font-size: 10pt;
             color: #333333;
+            line-height: 1.5;
         }
 
         .passport-number{
@@ -152,7 +153,7 @@
          .from-date {
             position: absolute;
             z-index: 2;
-            top: 135mm;
+            top: 140mm;
             left: 30mm;
             width: 257mm;
             letter-spacing: 1px;
