@@ -357,7 +357,7 @@
     </div>
 
     <div class="sign2">
-        <p style="line-height: 1.5;">....................................</p>
+        <p style="line-height: 1.5;">................................................</p>
         <strong>Managing Director / Director</strong>
     </div>
 
