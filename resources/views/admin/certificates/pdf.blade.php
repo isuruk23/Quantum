@@ -109,7 +109,7 @@
             font-family: "Times New Roman", Times, serif;
             font-size: 10pt;
             color: #333333;
-            line-height: 2;
+            line-height: 2.2;
         }
 
         .passport-number{
@@ -225,7 +225,7 @@
         .certificate-number {
             position: absolute;
             z-index: 2;
-            bottom: 15mm;
+            bottom: 14mm;
             right: 80mm;
 
             font-family: "Times New Roman", Times, serif;
