@@ -101,7 +101,7 @@
         .course-para-2{
             position: absolute;
             z-index: 2;
-            top: 140mm;
+            top: 142mm;
             left: 90mm;
             width: 130mm;
             letter-spacing: 1px;
@@ -115,7 +115,7 @@
         .passport-number{
             position: absolute;
             z-index: 2;
-            top: 133mm;
+            top: 130mm;
             left: 68mm;
             width: 257mm;
 
@@ -154,7 +154,7 @@
          .from-date {
             position: absolute;
             z-index: 2;
-            top: 155mm;
+            top: 157mm;
             left: 30mm;
             width: 257mm;
             letter-spacing: 1px;
