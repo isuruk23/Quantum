@@ -195,7 +195,7 @@
             position: absolute;
             z-index: 2;
             bottom: 25mm;
-            left: 20mm;
+            left: 40mm;
             width: 257mm;
             line-height: 1.5; 
             text-align: center;
@@ -208,7 +208,7 @@
             position: absolute;
             z-index: 2;
             bottom: 25mm;
-            left: 90mm;
+            left: 110mm;
             width: 257mm;
             letter-spacing: 1px;
             line-height: 1.5; 
