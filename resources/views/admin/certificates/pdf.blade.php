@@ -58,7 +58,7 @@
             z-index: 2;
 
             /* Adjust these values to match your original template */
-            top: 105mm;
+            top: 115mm;
             left: 51mm;
             width: 200mm;
 
