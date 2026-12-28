@@ -195,7 +195,7 @@
         .sign2{
             position: absolute;
             z-index: 2;
-            bottom: 27mm;
+            bottom: 29mm;
             left: 20mm;
             width: 257mm;
             line-height: 1.5; 
@@ -209,7 +209,7 @@
         .sign3{
             position: absolute;
             z-index: 2;
-            bottom: 27mm;
+            bottom: 29mm;
             left: 90mm;
             width: 257mm;
             letter-spacing: 1px;
