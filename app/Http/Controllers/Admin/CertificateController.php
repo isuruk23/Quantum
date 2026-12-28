@@ -279,6 +279,8 @@ class CertificateController extends Controller
             'enrollment.batch.course'
         ])->findOrFail($id);
 
+    
+
         $pdf = Pdf::loadView(
             'admin.certificates.pdf',
             compact('certificate')
