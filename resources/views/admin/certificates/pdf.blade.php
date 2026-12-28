@@ -73,7 +73,7 @@
         .course-name {
             position: absolute;
             z-index: 2;
-            top: 68mm;
+            top: 75mm;
             left: 20mm;
             width: 257mm;
             font-weight: 800;
@@ -100,7 +100,7 @@
         .course-para-2{
             position: absolute;
             z-index: 2;
-            top: 130mm;
+            top: 135mm;
             left: 90mm;
             width: 130mm;
             letter-spacing: 1px;
@@ -114,7 +114,7 @@
         .passport-number{
             position: absolute;
             z-index: 2;
-            top: 125mm;
+            top: 130mm;
             left: 68mm;
             width: 257mm;
 
@@ -140,7 +140,7 @@
         .date-of-birth{
             position: absolute;
             z-index: 2;
-            top: 125mm;
+            top: 130mm;
             left: -40mm;
             width: 257mm;
 
@@ -153,7 +153,7 @@
          .from-date {
             position: absolute;
             z-index: 2;
-            top: 150mm;
+            top: 155mm;
             left: 30mm;
             width: 257mm;
             letter-spacing: 1px;
@@ -166,7 +166,7 @@
         .to-date {
             position: absolute;
             z-index: 2;
-            top: 142mm;
+            top: 147mm;
             left: 33mm;
             width: 257mm;
 
@@ -179,7 +179,7 @@
         .sign1{
             position: absolute;
             z-index: 2;
-            bottom: 30mm;
+            bottom: 25mm;
             left: -45mm;
             width: 257mm;
             letter-spacing: 1px;
@@ -193,7 +193,7 @@
         .sign2{
             position: absolute;
             z-index: 2;
-            bottom: 30mm;
+            bottom: 25mm;
             left: 20mm;
             width: 257mm;
             line-height: 1.5; 
@@ -206,7 +206,7 @@
         .sign3{
             position: absolute;
             z-index: 2;
-            bottom: 30mm;
+            bottom: 25mm;
             left: 90mm;
             width: 257mm;
             letter-spacing: 1px;
@@ -221,7 +221,7 @@
         .certificate-number {
             position: absolute;
             z-index: 2;
-            bottom: 20mm;
+            bottom: 15mm;
             right: 80mm;
 
             font-family: "Times New Roman", Times, serif;
@@ -233,7 +233,7 @@
         .date-issued {
             position: absolute;
             z-index: 2;
-            bottom: 20mm;
+            bottom: 15mm;
             left: 50mm;
 
             font-family: "Times New Roman", Times, serif;
