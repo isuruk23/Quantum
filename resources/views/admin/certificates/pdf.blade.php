@@ -81,12 +81,13 @@
             font-family: "Times New Roman", Times, serif;
             font-size: 20pt;
             color: #000;
+            line-height: 2;
         }
 
         .course-para-1{
             position: absolute;
             z-index: 2;
-            top: 110mm;
+            top: 105mm;
             left: 20mm;
             width: 257mm;
             letter-spacing: 1px;
