@@ -81,7 +81,7 @@
             font-family: "Times New Roman", Times, serif;
             font-size: 20pt;
             color: #000;
-            line-height: 2;
+            line-height: 1.5;
         }
 
         .course-para-1{
